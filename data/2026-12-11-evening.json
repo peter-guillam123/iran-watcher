@@ -1,0 +1,282 @@
+{
+  "generated_at": "2026-12-11T07:12:32.617514Z",
+  "window_since": "2026-12-11T05:00:00Z",
+  "window_until": "2026-12-11T07:12:05.930800Z",
+  "edition": "evening",
+  "diagnostics": [
+    {
+      "source": "federal_register",
+      "fetched": 0,
+      "kept": 0,
+      "ok": true
+    },
+    {
+      "source": "uk_parliament",
+      "fetched": 0,
+      "kept": 0,
+      "ok": true
+    },
+    {
+      "source": "un_press",
+      "fetched": 0,
+      "kept": 0,
+      "ok": true
+    },
+    {
+      "source": "iaea",
+      "fetched": 0,
+      "kept": 0,
+      "ok": true
+    },
+    {
+      "source": "state_dept",
+      "fetched": 1,
+      "kept": 0,
+      "ok": true
+    },
+    {
+      "source": "gov_uk",
+      "fetched": 0,
+      "kept": 0,
+      "ok": true
+    },
+    {
+      "source": "iran_international",
+      "fetched": 0,
+      "kept": 0,
+      "ok": true
+    },
+    {
+      "source": "telegram",
+      "fetched": 7,
+      "kept": 7,
+      "ok": true
+    },
+    {
+      "source": "x_via_rssapp",
+      "fetched": 2,
+      "kept": 0,
+      "ok": true
+    },
+    {
+      "source": "bluesky",
+      "fetched": 2,
+      "kept": 0,
+      "ok": true
+    },
+    {
+      "source": "reliefweb",
+      "fetched": 0,
+      "kept": 0,
+      "ok": true
+    }
+  ],
+  "day_shape": "7 items, all tier-4 regime channel output: IRIB and Defa Press commentary on Netanyahu's political troubles, Pezeshkian–Qalibaf messaging on diplomacy and defence, and a claimed anti-Gaza-deployment protest at the US Congress; no Western government, IAEA or Israeli press items.",
+  "threads": [
+    {
+      "label": "Regime commentary on Israel and US",
+      "summary": "IRIB carried commentary by analyst Zaraeii claiming Netanyahu's political defeat reflects an Israeli military defeat against Iran, while Defa Press described a protest at the US Congress against deploying American troops to Gaza under Trump's plan. Both items are regime-channel framings rather than independently reported events.",
+      "event_ids": [
+        "telegram:iribnews/377302",
+        "telegram:defapress_ir/74529"
+      ],
+      "tier4_present": true
+    },
+    {
+      "label": "Tehran leadership unity messaging",
+      "summary": "Defa Press ran a piece presenting recent statements by President Pezeshkian and Parliament Speaker Qalibaf as a shared government–parliament line built on diplomacy, defensive power and national cohesion. A separate Defa Press commentary framed Ukrainian cross-border operations as a warmongering threat to European security.",
+      "event_ids": [
+        "telegram:defapress_ir/74528",
+        "telegram:defapress_ir/74530"
+      ],
+      "tier4_present": true
+    },
+    {
+      "label": "IRIB domestic soft-news cycle",
+      "summary": "IRIB's Telegram pushed non-political domestic content including a Tabriz neighbourhood heating story, migratory birds in Qom wetland, and a five-day meteorology forecast warning of rising pollutants in major cities. No hard-news security or nuclear items appeared on the channel in this window.",
+      "event_ids": [
+        "telegram:iribnews/377301",
+        "telegram:iribnews/377300",
+        "telegram:iribnews/377299"
+      ],
+      "tier4_present": true
+    }
+  ],
+  "events": [
+    {
+      "id": "telegram:iribnews/377302",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-11T07:02:38Z",
+      "title": "🎦 زارعی، کارشناس مسائل غرب آسیا: شکست سیاسی نتانیاهو نشانه شکست نظامی اسرائیل در برابر ایران است. 🔹 با این…",
+      "url": "https://t.me/iribnews/377302",
+      "summary": "🎦 زارعی، کارشناس مسائل غرب آسیا: شکست سیاسی نتانیاهو نشانه شکست نظامی اسرائیل در برابر ایران است. 🔹 با این حال، تغییر دولت در اسرائیل تأثیری بر ماهیت جنایتکارانه این رژیم و سیاست‌های خصمانه آن ندارد. 🔹 این تحول صرفاً شکست برنامه‌های خیال‌پردازانه یک حزب است. 🌐 iribnews.ir 🆔 @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/377302"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Zaraeii, West Asia expert: Netanyahu's political defeat is a sign of Israel's military defeat against Iran.",
+      "summary_en": "Zaraeii, West Asia expert: Netanyahu's political defeat is a sign of Israel's military defeat against Iran. However, a change of government in Israel has no impact on the criminal nature of this regime and its hostile policies. This development is merely the failure of one party's fanciful plans.",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:defapress_ir/74530",
+      "source": "Regime channels",
+      "source_detail": "Defa Press — IRGC-affiliated defence press · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-11T06:53:47Z",
+      "title": "💢 خطر جنگ‌افروزی رژیم کی‌یف برای امنیت اروپا 🔸 در ماه‌های اخیر، تحولات امنیتی و نظامی مرتبط با جنگ اوکراین…",
+      "url": "https://t.me/defapress_ir/74530",
+      "summary": "💢 خطر جنگ‌افروزی رژیم کی‌یف برای امنیت اروپا 🔸 در ماه‌های اخیر، تحولات امنیتی و نظامی مرتبط با جنگ اوکراین ابعاد تازه‌ای به خود گرفته و نگرانی‌های جدی را در سطح بین‌المللی ایجاد کرده است. اقدامات نظامی فرامرزی اوکراین، از جمله حملات پهپادی به مناطقی فراتر از مرز‌های شرقی اروپا و هدف قرار دادن اهدافی در آب‌های دوردست نظیر دریای مدیترانه، معادلات امنیتی قاره سبز را دستخوش تغییر کرده است. این رویکرد یک‌جانبه، نه‌تنها خطرات ناشی از گسترش درگیری‌ها و نقض هنجار‌های بین‌المللی را افزایش داده، بلکه چالش‌های تازه‌ای را برای متحدان غربی کی‌یف به همراه داشته است؛ کشور‌هایی که اکنون بیش از گذشته ضرورت ایف",
+      "details": {
+        "channel_handle": "defapress_ir",
+        "channel_display": "Defa Press",
+        "language": "fa",
+        "post_id": "defapress_ir/74530"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "The danger of the Kyiv regime's warmongering for European security",
+      "summary_en": "The danger of the Kyiv regime's warmongering for European security. In recent months, security and military developments related to the Ukraine war have taken on new dimensions and created serious concerns at the international level. Ukraine's cross-border military operations, including drone attacks on areas beyond Europe's eastern borders and targeting objectives in distant waters such as the Mediterranean Sea, have altered the security equations of the European continent. This unilateral approach has not only increased the dangers arising from the escalation of conflicts and violation of international norms, but has also brought new challenges for the Western allies of Kyiv; countries that now more than ever face the necessity of",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/377301",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-11T06:21:56Z",
+      "title": "🎦 خانه‌ای در تبریز که گرمایش را با هموطنانش تقسیم کرد @iribnews",
+      "url": "https://t.me/iribnews/377301",
+      "summary": "🎦 خانه‌ای در تبریز که گرمایش را با هموطنانش تقسیم کرد @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/377301"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "A house in Tabriz that shared heating with its countrymen",
+      "summary_en": "A house in Tabriz that shared heating with its countrymen",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:defapress_ir/74529",
+      "source": "Regime channels",
+      "source_detail": "Defa Press — IRGC-affiliated defence press · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-11T06:16:06Z",
+      "title": "💢 تجمع اعتراضی در کنگره علیه اعزام نظامیان آمریکایی به غزه 🔸 جمعی از فعالان مدنی با برپایی تجمع اعتراضی در…",
+      "url": "https://t.me/defapress_ir/74529",
+      "summary": "💢 تجمع اعتراضی در کنگره علیه اعزام نظامیان آمریکایی به غزه 🔸 جمعی از فعالان مدنی با برپایی تجمع اعتراضی در ساختمان کنگره آمریکا، ضمن مخالفت با اعزام نظامیان آمریکایی به نوار غزه در چارچوب طرح ادعایی صلح دونالد ترامپ، تأکید کردند که این طرح هیچ منفعتی برای فلسطینیان ندارد. 🔸 شرکت‌کنندگان در این تجمع با سر دادن شعار‌هایی همچون «نه به نیروی زمینی، نه به بمباران هوایی؛ اسرائیل به کشتار ادامه می‌دهد»، سیاست‌های رژیم صهیونیستی را محکوم کردند و شعار‌هایی با مضامین «توقف تروریسم اسرائیل» و «تداوم نسل‌کشی توسط اسرائیل» سردادند. 🔸 در این تجمع، معترضان با اشاره به طرح دونالد ترامپ برای صلح که شامل استقرا",
+      "details": {
+        "channel_handle": "defapress_ir",
+        "channel_display": "Defa Press",
+        "language": "fa",
+        "post_id": "defapress_ir/74529"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Protest gathering at Congress against sending American military personnel to Gaza",
+      "summary_en": "Protest gathering at Congress against sending American military personnel to Gaza. A group of civil activists held a protest gathering at the building of the United States Congress, while opposing the deployment of American military personnel to the Gaza Strip as part of Donald Trump's alleged peace plan, emphasised that this plan provides no benefit to Palestinians. Participants in this gathering, by chanting slogans such as 'No to ground forces, no to airstrikes; Israel continues massacres', condemned the policies of the Zionist regime and chanted slogans with messages including 'Stop Israeli terrorism' and 'Continuation of genocide by Israel'. In this gathering, protesters, referring to Donald Trump's peace plan which includes the deployment of",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/377300",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-11T06:02:00Z",
+      "title": "🎦 پرواز «عقاب‌های دریایی دم سفید» در میان هزاران پرنده مهاجر در تالاب قم @iribnews",
+      "url": "https://t.me/iribnews/377300",
+      "summary": "🎦 پرواز «عقاب‌های دریایی دم سفید» در میان هزاران پرنده مهاجر در تالاب قم @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/377300"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "The flight of white-tailed sea eagles amongst thousands of migratory birds in Qom wetland",
+      "summary_en": "The flight of white-tailed sea eagles amongst thousands of migratory birds in Qom wetland",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:defapress_ir/74528",
+      "source": "Regime channels",
+      "source_detail": "Defa Press — IRGC-affiliated defence press · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-11T05:34:14Z",
+      "title": "💢 دیپلماسی، قدرت دفاعی و انسجام ملی؛ پیام مشترک رؤسای دولت و مجلس 🔸 اظهارات اخیر مسعود پزشکیان و محمدباقر…",
+      "url": "https://t.me/defapress_ir/74528",
+      "summary": "💢 دیپلماسی، قدرت دفاعی و انسجام ملی؛ پیام مشترک رؤسای دولت و مجلس 🔸 اظهارات اخیر مسعود پزشکیان و محمدباقر قالیباف نشان می‌دهد که دیپلماسی فعال، حفظ توان دفاعی و تقویت انسجام ملی، سه محور اصلی رویکرد مشترک دولت و مجلس در مواجهه با فشارهای خارجی و تحولات منطقه‌ای است؛ رویکردی که در کنار توسعه همکاری با همسایگان، بر پیوند میان قدرت میدانی، ظرفیت دیپلماتیک و توان داخلی کشور تأکید دارد. 🔸 اگرچه این دو مقام در سخنان خود از زوایای متفاوتی به تحولات پرداخته‌اند، اما بررسی مجموع مواضع آنان نشان می‌دهد که چهار محور اصلی در گفتمان سیاسی آنها برجستگی دارد: تداوم دیپلماسی، حفظ قدرت دفاعی و بازدارندگی، توسع",
+      "details": {
+        "channel_handle": "defapress_ir",
+        "channel_display": "Defa Press",
+        "language": "fa",
+        "post_id": "defapress_ir/74528"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Diplomacy, defensive power and national cohesion; a shared message from the heads of government and parliament",
+      "summary_en": "Diplomacy, defensive power and national cohesion; a shared message from the heads of government and parliament. Recent statements by Masoud Pezeshkian and Mohammad Baqer Qalibaf demonstrate that active diplomacy, maintaining defensive capacity and strengthening national cohesion are three main pillars of the government and parliament's shared approach in confronting external pressures and regional developments; an approach that, alongside developing cooperation with neighbours, emphasises the link between field-based power, diplomatic capacity and the country's internal capability. Although these two officials have addressed developments from different angles in their statements, an examination of the totality of their positions shows that four main pillars feature prominently in their political discourse: continuation of diplomacy, preservation of defensive power and deterrence, development of",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/377299",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-11T05:01:56Z",
+      "title": "🎦 هواشناسی: طی ۵ روز آینده جوی آرام همراه با افزایش آلاینده‌ها در شهرهای بزرگ پیش‌بینی می‌شود. 🌐 iribnews.ir…",
+      "url": "https://t.me/iribnews/377299",
+      "summary": "🎦 هواشناسی: طی ۵ روز آینده جوی آرام همراه با افزایش آلاینده‌ها در شهرهای بزرگ پیش‌بینی می‌شود. 🌐 iribnews.ir 🆔 @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/377299"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Meteorology: Over the next five days, calm weather accompanied by increased pollutants in major cities is forecast.",
+      "summary_en": "Meteorology: Over the next five days, calm weather accompanied by increased pollutants in major cities is forecast.",
+      "has_figures": false
+    }
+  ]
+}
