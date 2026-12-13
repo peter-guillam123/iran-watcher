@@ -1,0 +1,315 @@
+{
+  "generated_at": "2026-12-13T05:40:56.773544Z",
+  "window_since": "2026-12-13T05:00:00Z",
+  "window_until": "2026-12-13T05:40:09.486036Z",
+  "edition": "evening",
+  "diagnostics": [
+    {
+      "source": "federal_register",
+      "fetched": 1,
+      "kept": 0,
+      "ok": true
+    },
+    {
+      "source": "uk_parliament",
+      "fetched": 0,
+      "kept": 0,
+      "ok": true
+    },
+    {
+      "source": "un_press",
+      "fetched": 0,
+      "kept": 0,
+      "ok": true
+    },
+    {
+      "source": "iaea",
+      "fetched": 0,
+      "kept": 0,
+      "ok": true
+    },
+    {
+      "source": "state_dept",
+      "fetched": 0,
+      "kept": 0,
+      "ok": true
+    },
+    {
+      "source": "gov_uk",
+      "fetched": 0,
+      "kept": 0,
+      "ok": true
+    },
+    {
+      "source": "iran_international",
+      "fetched": 0,
+      "kept": 0,
+      "ok": true
+    },
+    {
+      "source": "telegram",
+      "fetched": 8,
+      "kept": 8,
+      "ok": true
+    },
+    {
+      "source": "x_via_rssapp",
+      "fetched": 0,
+      "kept": 0,
+      "ok": true
+    },
+    {
+      "source": "bluesky",
+      "fetched": 2,
+      "kept": 0,
+      "ok": true
+    },
+    {
+      "source": "reliefweb",
+      "fetched": 0,
+      "kept": 0,
+      "ok": true
+    }
+  ],
+  "day_shape": "8 items, all tier-4 regime channel posts: IRIB reports Israeli artillery on southern Lebanon towns and a claimed Houthi drone attack on Riyadh, Pezeshkian defends labour minister at impeachment, Foreign Ministry vows response to US/Israeli threats; nothing from UK, US or IAEA.",
+  "threads": [
+    {
+      "label": "Regional strikes reported by IRIB",
+      "summary": "IRIB said Israeli artillery targeted Hadatha, Wadi al-Sulooqi, Wadi al-Hajir and areas around Kafr Shouba in southern Lebanon, with reported Israeli military patrols near the border. IRIB separately claimed Yemeni forces attacked targets in Riyadh, while the Saudi-led coalition said it intercepted a Houthi drone.",
+      "event_ids": [
+        "telegram:iribnews/377620",
+        "telegram:iribnews/377623"
+      ],
+      "tier4_present": true
+    },
+    {
+      "label": "Tehran domestic politics and posture",
+      "summary": "IRIB said President Pezeshkian attended a parliamentary session on the impeachment of Cooperation, Labour and Social Welfare Minister Meidari and defended him. Defa Press quoted the Foreign Ministry's Parliamentary and Legal Director Nushabad saying Iran would firmly defend its territorial integrity against any US or Israeli aggression.",
+      "event_ids": [
+        "telegram:iribnews/377625",
+        "telegram:defapress_ir/74643"
+      ],
+      "tier4_present": true
+    },
+    {
+      "label": "Regime channel Western-threat framing",
+      "summary": "IRIB relayed a Wall Street Journal piece saying Europe faces potential direct military conflict with Russia over sabotage and cyber attacks. A separate IRIB post cited the Telegraph claiming Greater Manchester mayor Andy Burnham — mislabelled as UK Prime Minister — is stockpiling water and pet food against combined, cyber and weather threats.",
+      "event_ids": [
+        "telegram:iribnews/377624",
+        "telegram:iribnews/377621"
+      ],
+      "tier4_present": true
+    },
+    {
+      "label": "War residue and martyr messaging",
+      "summary": "IRIB warned residents of Sanandaj that controlled demolition of ordnance remaining from the recent 'imposed war' would take place at Imam Ali camp in Dushan, with explosion sounds possible across parts of the city. Defa Press published the mother of 'martyr' Mahdi Moradi recounting his year-long effort to deploy to Syria as a Basij volunteer.",
+      "event_ids": [
+        "telegram:iribnews/377622",
+        "telegram:defapress_ir/74642"
+      ],
+      "tier4_present": true
+    }
+  ],
+  "events": [
+    {
+      "id": "telegram:iribnews/377625",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-13T05:38:39Z",
+      "title": "پزشکیان به مجلس رفت 🔹 رئیس‌جمهور برای حضور در جلسۀ استیضاح وزیر تعاون، کار و رفاه اجتماعی و دفاع از میدری به…",
+      "url": "https://t.me/iribnews/377625",
+      "summary": "پزشکیان به مجلس رفت 🔹 رئیس‌جمهور برای حضور در جلسۀ استیضاح وزیر تعاون، کار و رفاه اجتماعی و دفاع از میدری به مجلس رفت. @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/377625"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Pezeshkian goes to parliament: President attends session on impeachment of Minister of Cooperation, Labour and Social Welfare and defends Meidari",
+      "summary_en": "Pezeshkian goes to parliament: The President attended a session on the impeachment of the Minister of Cooperation, Labour and Social Welfare and defended Meidari at parliament.",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:defapress_ir/74643",
+      "source": "Regime channels",
+      "source_detail": "Defa Press — IRGC-affiliated defence press · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-13T05:33:03Z",
+      "title": "💢 نوش‌آبادی: ایران در برابر هرگونه تهدید و تجاوز قاطعانه می‌ایستد 🔸 مدیرکل پارلمانی و قوانین وزارت امور خارجه…",
+      "url": "https://t.me/defapress_ir/74643",
+      "summary": "💢 نوش‌آبادی: ایران در برابر هرگونه تهدید و تجاوز قاطعانه می‌ایستد 🔸 مدیرکل پارلمانی و قوانین وزارت امور خارجه در گفت‌وگو با دفاع‌پرس، با تأکید بر موضع قاطع ایران در برابر تهدیدات آمریکا و رژیم صهیونیستی، گفت: جمهوری اسلامی ایران در برابر هرگونه تهدید و تجاوز، قاطعانه از منافع و تمامیت ارضی خود دفاع خواهد کرد. 🔸 کنوانسیون منع سلاح‌های شیمیایی، مهم‌ترین معاهده بین‌المللی در زمینه منع تولید، انباشت و استفاده از جنگ‌افزارهای شیمیایی است که در ۱۳ ژانویه ۱۹۹۳ به تصویب رسید و از ۲۹ آوریل ۱۹۹۷ لازم‌الاجرا شد. 🔸 بدیهی است طرح ادعاهای بی‌اساس آمریکا درباره احتمال به‌کارگیری سلاح‌های شیمیایی از سوی ایران",
+      "details": {
+        "channel_handle": "defapress_ir",
+        "channel_display": "Defa Press",
+        "language": "fa",
+        "post_id": "defapress_ir/74643"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Nushabad: Iran will firmly stand against any threat and aggression: Parliamentary and legal director of the Foreign Ministry...",
+      "summary_en": "Nushabad: Iran will firmly stand against any threat and aggression: The Parliamentary and Legal Director of the Foreign Ministry, speaking with Defapress, emphasised Iran's firm stance against threats from America and the Zionist regime, stating: The Islamic Republic of Iran will firmly defend its interests and territorial integrity against any threat and aggression. The Convention on the Prohibition of Chemical Weapons is the most important international treaty in the field of preventing the production, stockpiling and use of chemical weapons, which was approved on 13 January 1993 and entered into force on 29 April 1997. It is obvious that raising baseless American claims about the possibility of Iran using chemical weapons...",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/377624",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-13T05:33:01Z",
+      "title": "وال‌ استریت ژورنال: اروپا در آستانه جنگ با روسیه قرار دارد 🔹 روزنامه وال‌ استریت ژورنال با اشاره به گسترش…",
+      "url": "https://t.me/iribnews/377624",
+      "summary": "وال‌ استریت ژورنال: اروپا در آستانه جنگ با روسیه قرار دارد 🔹 روزنامه وال‌ استریت ژورنال با اشاره به گسترش عملیات خرابکارانه و حملات سایبری در کشورهای اروپایی، هشدار داد که تشدید تقابل بین مسکو و اروپا می‌تواند به درگیری نظامی مستقیم منجر شود. 🔹 وال‌استریت ژورنال می‌نویسد اروپا با معضلی دوگانه روبه‌روست؛ از یک سو دولت‌ها می‌دانند روسیه فشارهای خود را افزایش داده و توانایی این قاره برای حفاظت از امنیتش را می‌آزماید و از سوی دیگر، بخش‌های گسترده‌ای از افکار عمومی اروپا تمایلی به پذیرش هزینه‌های یک رویارویی آشکار ندارند. @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/377624"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Wall Street Journal: Europe is on the verge of war with Russia: The Wall Street Journal, referring to the expansion...",
+      "summary_en": "Wall Street Journal: Europe is on the verge of war with Russia: The Wall Street Journal, referring to the expansion of sabotage operations and cyber attacks in European countries, warned that an escalation of confrontation between Moscow and Europe could lead to direct military conflict. The Wall Street Journal writes that Europe faces a dual dilemma; on one hand, governments know that Russia has increased its pressure and is testing this continent's ability to protect its security, and on the other hand, broad sections of European public opinion are unwilling to accept the costs of an open confrontation.",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/377623",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-13T05:25:11Z",
+      "title": "حمله یمن به اهدافی در شهر ریاض عربستان 🔹 منابع خبری امروز (یکشنبه) از حمله یمن به اهدافی در شهر ریاض عربستان…",
+      "url": "https://t.me/iribnews/377623",
+      "summary": "حمله یمن به اهدافی در شهر ریاض عربستان 🔹 منابع خبری امروز (یکشنبه) از حمله یمن به اهدافی در شهر ریاض عربستان خبر دادند. 🔹 از سوی دیگر، ائتلاف عربی تحت امر عربستان مدعی رهگیری پهپاد شلیک شده از سوی نیروهای انصارالله یمن به سمت ریاض شده است. @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/377623"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Yemen attacks targets in Riyadh, Saudi Arabia: News sources today (Sunday) reported Yemen's attack on targets in the city of Riyadh, Saudi Arabia...",
+      "summary_en": "Yemen attacks targets in Riyadh, Saudi Arabia: News sources today (Sunday) reported Yemen's attack on targets in the city of Riyadh, Saudi Arabia. Meanwhile, the Arab coalition under Saudi command claimed to have intercepted a drone fired by Houthi forces towards Riyadh.",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/377622",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-13T05:18:01Z",
+      "title": "احتمال شنیده‌شدن صدای انفجار در سنندج 🔹 عملیات انهدام کنترل‌شده مهمات باقی‌مانده از جنگ تحمیلی اخیر، صبح…",
+      "url": "https://t.me/iribnews/377622",
+      "summary": "احتمال شنیده‌شدن صدای انفجار در سنندج 🔹 عملیات انهدام کنترل‌شده مهمات باقی‌مانده از جنگ تحمیلی اخیر، صبح امروز در پادگان امام علی(ع) دوشان سنندج انجام می‌شود و احتمال شنیده‌شدن صدای انفجار در برخی مناطق شهر وجود دارد. @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/377622"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Possibility of explosion sounds being heard in Sanandaj: Controlled demolition of remaining ordnance from the recent imposed war...",
+      "summary_en": "Possibility of explosion sounds being heard in Sanandaj: Controlled demolition of remaining ordnance from the recent imposed war will take place this morning at Imam Ali camp in Dushan, Sanandaj, and there is a possibility of explosion sounds being heard in some areas of the city.",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/377621",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-13T05:10:04Z",
+      "title": "تلگراف: نخست‌وزیر انگلیس از ترس بحران احتمالی، آب و غذا ذخیره می‌کند 🔹 روزنامه تلگراف گزارش داد که اندی…",
+      "url": "https://t.me/iribnews/377621",
+      "summary": "تلگراف: نخست‌وزیر انگلیس از ترس بحران احتمالی، آب و غذا ذخیره می‌کند 🔹 روزنامه تلگراف گزارش داد که اندی برنهام، نخست‌وزیر انگلیس، برای مواجهه با شرایط اضطراری آب بسته‌بندی‌شده و غذای حیوانات خانگی ذخیره می‌کند. 🔹 برنهام گفته بریتانیا باید طی دهه آینده خود را برای تهدیدهای گوناگون، از جمله حملات ترکیبی و سایبری و پدیده‌های جوی شدید، جدی‌تر آماده کند. 🔹 بر اساس گزارش این روزنامه، برنهام خواستار گفت‌وگوی صریح با مردم درباره ضرورت آمادگی برای شرایط اضطراری شد و گفته جهان بیش از گذشته غیرقابل پیش‌بینی شده است. @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/377621"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Telegraph: UK Prime Minister stockpiles water and food over fears of potential crisis: The Telegraph reported that Andy...",
+      "summary_en": "Telegraph: UK Prime Minister stockpiles water and food over fears of potential crisis: The Telegraph reported that Andy Burnham, the British Prime Minister, is stockpiling bottled water and pet food to cope with emergency situations. Burnham said Britain must prepare itself more seriously over the coming decade for various threats, including combined attacks, cyber attacks and severe weather phenomena. According to the newspaper's report, Burnham called for frank dialogue with the public about the need to prepare for emergency situations, saying the world has become more unpredictable than ever before.",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/377620",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-13T05:04:01Z",
+      "title": "توپخانه رژیم صهیونیستی مناطقی در جنوب لبنان را هدف قرار داد 🔹 در این حملات شهرک حداثا، مناطق وادی السلوقی،…",
+      "url": "https://t.me/iribnews/377620",
+      "summary": "توپخانه رژیم صهیونیستی مناطقی در جنوب لبنان را هدف قرار داد 🔹 در این حملات شهرک حداثا، مناطق وادی السلوقی، وادی الحجیر و اطراف شهرک القصیر هدف قرار گرفت. 🔹 منابع خبری همچنین از گشت زنی نظامیان صهیونیست در اطراف شهرک کفرشوبا در جنوب لبنان خبر دادند. @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/377620"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Zionist regime artillery targets areas in southern Lebanon: In these attacks, the town of Hadatha, the areas of Wadi al-Sulooqi...",
+      "summary_en": "Zionist regime artillery targets areas in southern Lebanon: In these attacks, the town of Hadatha, the areas of Wadi al-Sulooqi, Wadi al-Hajir and the surroundings of the town of al-Qasir came under fire. News sources also reported Zionist military patrols around the town of Kafr Shouba in southern Lebanon.",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:defapress_ir/74642",
+      "source": "Regime channels",
+      "source_detail": "Defa Press — IRGC-affiliated defence press · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-13T05:00:48Z",
+      "title": "💢 روایت مادر از روز‌های دوری و دلتنگی/ «مهدی» برای رفتن به سوریه یک سال تلاش کرد 🔸 مادر شهید مهدی مرادی…",
+      "url": "https://t.me/defapress_ir/74642",
+      "summary": "💢 روایت مادر از روز‌های دوری و دلتنگی/ «مهدی» برای رفتن به سوریه یک سال تلاش کرد 🔸 مادر شهید مهدی مرادی می‌گوید پسرش از کودکی آرزو داشت پاسدار شود و برای رسیدن به این هدف بار‌ها تلاش کرد. او نخستین بار به‌صورت داوطلب بسیجی راهی سوریه شد و در برابر نگرانی‌های…",
+      "details": {
+        "channel_handle": "defapress_ir",
+        "channel_display": "Defa Press",
+        "language": "fa",
+        "post_id": "defapress_ir/74642"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Mother's account of days of separation and longing: 'Mahdi' spent a year trying to go to Syria: The mother of martyr Mahdi Moradi...",
+      "summary_en": "Mother's account of days of separation and longing: 'Mahdi' spent a year trying to go to Syria: The mother of martyr Mahdi Moradi says her son had dreamed from childhood of becoming a Basij volunteer and made several attempts to achieve this goal. He first went to Syria as a volunteer Basij fighter and in the face of concerns...",
+      "has_figures": false
+    }
+  ]
+}
