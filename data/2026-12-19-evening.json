@@ -1,0 +1,1532 @@
+{
+  "generated_at": "2026-12-19T18:40:27.429907Z",
+  "window_since": "2026-12-19T05:00:00Z",
+  "window_until": "2026-12-19T18:38:46.719277Z",
+  "edition": "evening",
+  "diagnostics": [
+    {
+      "source": "federal_register",
+      "fetched": 2,
+      "kept": 0,
+      "ok": true
+    },
+    {
+      "source": "uk_parliament",
+      "fetched": 0,
+      "kept": 0,
+      "ok": true
+    },
+    {
+      "source": "un_press",
+      "fetched": 0,
+      "kept": 0,
+      "ok": true
+    },
+    {
+      "source": "iaea",
+      "fetched": 0,
+      "kept": 0,
+      "ok": true
+    },
+    {
+      "source": "state_dept",
+      "fetched": 1,
+      "kept": 0,
+      "ok": true
+    },
+    {
+      "source": "gov_uk",
+      "fetched": 1,
+      "kept": 0,
+      "ok": true
+    },
+    {
+      "source": "iran_international",
+      "fetched": 4,
+      "kept": 4,
+      "ok": true
+    },
+    {
+      "source": "telegram",
+      "fetched": 43,
+      "kept": 43,
+      "ok": true
+    },
+    {
+      "source": "x_via_rssapp",
+      "fetched": 7,
+      "kept": 4,
+      "ok": true
+    },
+    {
+      "source": "bluesky",
+      "fetched": 41,
+      "kept": 8,
+      "ok": true
+    },
+    {
+      "source": "reliefweb",
+      "fetched": 0,
+      "kept": 0,
+      "ok": true
+    }
+  ],
+  "day_shape": "59 items: IRGC Navy says four smuggling tankers have exploded in the eastern Strait of Hormuz, US Treasury lifts sanctions on six firms and nine tankers tied to Iran-oil smuggling, IDF reports two Hezbollah operatives killed in south Lebanon strike, Khamenei issues multiple condolence messages, nothing from UK Parliament or IAEA.",
+  "threads": [
+    {
+      "label": "Strait of Hormuz tanker incidents",
+      "summary": "Defa Press, citing the IRGC Navy, said two smuggling tankers caught fire and exploded during a ship-to-ship crude transfer in the eastern Strait of Hormuz, bringing the total of affected vessels to four. Iran International cited CNN and an AFP review of some 200 incidents reporting that Iranian missile and drone attacks, not mines, were disrupting Hormuz oil shipments.",
+      "event_ids": [
+        "telegram:defapress_ir/75105",
+        "telegram:defapress_ir/75104",
+        "iranintl:https://www.iranintl.com/en/202612197211"
+      ],
+      "tier4_present": true
+    },
+    {
+      "label": "US Treasury lifts Iran oil-smuggling sanctions",
+      "summary": "The Jerusalem Post reported that the US Treasury on Friday lifted sanctions on six companies and nine tankers previously linked to a network accused of smuggling Iranian oil disguised as Iraqi oil. Senator Chris Coons, incoming chair of the Senate Foreign Relations Committee, said one of his first actions would be to examine how the war with Iran began.",
+      "event_ids": [
+        "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n4z7pnwhr226",
+        "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n4zgu6ow2p2x"
+      ],
+      "tier4_present": false
+    },
+    {
+      "label": "South Lebanon strikes and withdrawal talk",
+      "summary": "The IDF said a Friday drone strike near Dimashqiyeh killed two Hezbollah operatives on a motorcycle approaching its south Lebanon buffer zone, with Lebanese media also reporting two dead near Jarmaq. The Jerusalem Post cited Nidaa al-Watan reporting that Eisenkot has agreed to an Israeli withdrawal from southern Lebanon in parallel with Hezbollah's disarmament, alongside analyses on UNIFIL succession.",
+      "event_ids": [
+        "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n4zlchteef2y",
+        "x_via_rssapp:90c5081002b21d3389cbd26e362c99ac",
+        "x_via_rssapp:a2242db0d9177e6ae495c815e4a5a475",
+        "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n4zsgh3n6d2u",
+        "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n4zhse4us225",
+        "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n4zhn33j3v2y"
+      ],
+      "tier4_present": false
+    },
+    {
+      "label": "Yemen–Saudi strike exchanges",
+      "summary": "Houthi spokesman Yahya Saree, reported by Defa Press and the Jerusalem Post, claimed attacks on three power stations in Saudi Arabia's Jazan region. Defa Press also quoted the Yemeni armed forces spokesman saying Saudi F-15 and Typhoon jets carried out 130 airstrikes in 24 hours across Sana'a, Jawf, Taiz, Saada, Lahj, Hajjah and Hudaydah.",
+      "event_ids": [
+        "telegram:defapress_ir/75097",
+        "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n4zvjlllrz2r",
+        "telegram:defapress_ir/75109",
+        "telegram:defapress_ir/75107"
+      ],
+      "tier4_present": true
+    },
+    {
+      "label": "Khamenei condolences and wartime messaging",
+      "summary": "Khamenei's office and IRIB carried condolence messages from the Supreme Leader for Dr Seyyed Alireza Marandi, Ayatollah Seyyed Mohsen Khazaali and the wife of Bahrain's Ayatollah Isa Qassem. Defa Press reported the Assembly of Experts calling any weakening of velayat-e faqih during wartime an act against national security, while Iran International said Tehran cut government working hours over gas shortages.",
+      "event_ids": [
+        "telegram:rahbar_ir/1588",
+        "telegram:rahbar_ir/1589",
+        "telegram:rahbar_ir/1587",
+        "telegram:rahbar_ir/1586",
+        "telegram:defapress_ir/75099",
+        "telegram:defapress_ir/75085",
+        "telegram:defapress_ir/75080",
+        "iranintl:https://www.iranintl.com/en/202612198441"
+      ],
+      "tier4_present": true
+    }
+  ],
+  "events": [
+    {
+      "id": "telegram:iribnews/378869",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T18:27:43Z",
+      "title": "افزایش ۶۰ تا ۸۰ درصدی حقوق کارمندان و بازنشستگان در سال ۱۴۰۶/ افزایش مبلغ کالابرگ کم‌درآمدها در سال ۱۴۰۶ رئیس…",
+      "url": "https://t.me/iribnews/378869",
+      "summary": "افزایش ۶۰ تا ۸۰ درصدی حقوق کارمندان و بازنشستگان در سال ۱۴۰۶/ افزایش مبلغ کالابرگ کم‌درآمدها در سال ۱۴۰۶ رئیس سازمان برنامه و بودجه: 🔹 بر اساس نظر رئیس‌جمهور، حقوق کارمندان و بازنشستگان در سال آینده به‌طور متوسط ۶۰ درصد افزایش خواهد یافت و این افزایش برای اقشار ضعیف‌تر ممکن است به ۸۰ درصد برسد. 🔹 سقف معافیت مالیاتی حقوق کارمندان به ۷۰ میلیون تومان خواهد رسید. 🔹 کمک‌هزینه ماهانه مادرانی که صاحب فرزند می‌شوند، در سال آینده با افزایش ۵۰ درصدی از ۲ میلیون به ۳ میلیون تومان خواهد رسید و مستقیماً به حساب مادران واریز خواهد شد. 🔹 تاکنون ۲۶ میلیون نفر شناسایی شده‌اند که ماهانه ۵۰۰ هزار تومان به حساب آ",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/378869"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "60 to 80 per cent increase in salaries of employees and pensioners in 1406 / Increase in allowance for low-income earners in 1406",
+      "summary_en": "60 to 80 per cent increase in salaries of employees and pensioners in 1406 / Increase in allowance for low-income earners in 1406 Head of Planning and Budget Organisation: According to the President's view, salaries of employees and pensioners will increase by an average of 60 per cent next year, and this increase may reach 80 per cent for the most vulnerable sectors. The ceiling for tax exemption of employee salaries will reach 70 million tomans. The monthly assistance for mothers who give birth will increase by 50 per cent from 2 million to 3 million tomans next year and will be transferred directly to mothers' accounts. To date, 26 million people have been identified who receive 500,000 tomans monthly to their accounts",
+      "has_figures": true,
+      "figures_examples": [
+        "70 million",
+        "2 million",
+        "3 million",
+        "26 million"
+      ]
+    },
+    {
+      "id": "telegram:iribnews/378868",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T18:16:55Z",
+      "title": "🎦 در فرانسه چه می‌گذرد؟ @iribnews",
+      "url": "https://t.me/iribnews/378868",
+      "summary": "🎦 در فرانسه چه می‌گذرد؟ @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/378868"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "What is happening in France?",
+      "summary_en": "What is happening in France?",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/378867",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T18:15:05Z",
+      "title": "ریزش معدن زغال‌سنگ در آزادشهر گلستان یک نفر مبحوس شد 🔹 احمدرضا آدینه فرماندار آزادشهر از ریزش معدن زغال‌سنگ…",
+      "url": "https://t.me/iribnews/378867",
+      "summary": "ریزش معدن زغال‌سنگ در آزادشهر گلستان یک نفر مبحوس شد 🔹 احمدرضا آدینه فرماندار آزادشهر از ریزش معدن زغال‌سنگ گمانه در حوزه این شهرستان خبر داد و گفت: براثر این حادثه که شنبه شب رخ داد یک معدنکار محبوس شده که نیروهای امدادی درحال نجات وی هستند. @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/378867"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Coal mine collapse in Azadshahr, Golestan: one person trapped",
+      "summary_en": "Coal mine collapse in Azadshahr, Golestan: one person trapped Ahmadrezā Ādineh, governor of Azadshahr, reported the collapse of a coal mine pit in this county and said: as a result of this incident, which occurred Saturday evening, one miner has been trapped and rescue forces are working to rescue him.",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/378866",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T18:06:25Z",
+      "title": "🎦 استقراض ۵۸۰ میلیارد دلاری دولت آمریکا برای تامین بودجه‌ی دو ماه 🔹 آماری که نسبت به مدت مشابه سال قبل،…",
+      "url": "https://t.me/iribnews/378866",
+      "summary": "🎦 استقراض ۵۸۰ میلیارد دلاری دولت آمریکا برای تامین بودجه‌ی دو ماه 🔹 آماری که نسبت به مدت مشابه سال قبل، افزایش ۲۸ درصدی را نشان می‌دهد. @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/378866"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "US government borrows 580 billion dollars to meet two-month budget",
+      "summary_en": "US government borrows 580 billion dollars to meet two-month budget A figure that shows a 28 per cent increase compared with the same period last year.",
+      "has_figures": true,
+      "figures_examples": [
+        "580 billion"
+      ]
+    },
+    {
+      "id": "telegram:defapress_ir/75109",
+      "source": "Regime channels",
+      "source_detail": "Defa Press — IRGC-affiliated defence press · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T18:03:51Z",
+      "title": "💢 ۱۳۰ حمله هوایی رژیم سعودی به یمن طی ۲۴ ساعت اخیر 🔸 سخنگوی نیروهای مسلح یمن گفت: جنگنده‌های سعودی طی ۲۴ ساعت…",
+      "url": "https://t.me/defapress_ir/75109",
+      "summary": "💢 ۱۳۰ حمله هوایی رژیم سعودی به یمن طی ۲۴ ساعت اخیر 🔸 سخنگوی نیروهای مسلح یمن گفت: جنگنده‌های سعودی طی ۲۴ ساعت گذشته ۱۳۰ حمله هوایی به اهداف غیرنظامی در پایتخت صنعاء و استان‌های الجوف، تعز، صعده، لحج، حجه و الحدیده انجام دادند. 🔸 این حملات با جنگنده‌های «اف-۱۵» و «تایفون» صورت گرفت که از پایگاه‌های خمیس مشیط و طائف به پرواز درآمده بودند. 🔸 در پی این حملات، ده‌ها نفر شهید و زخمی شدند که بیشتر آن‌ها زنان و کودکان هستند. 🔸 با احتساب این حملات، مجموع حملات هوایی و موشکی تجاوز آمریکا و عربستان علیه یمن از زمان آغاز تشدید حملات به ۸ هزار و ۴۳۰ مورد رسیده است. dnws.ir/003ilv @Defapress_ir",
+      "details": {
+        "channel_handle": "defapress_ir",
+        "channel_display": "Defa Press",
+        "language": "fa",
+        "post_id": "defapress_ir/75109"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "130 Saudi airstrikes on Yemen in past 24 hours",
+      "summary_en": "130 Saudi airstrikes on Yemen in past 24 hours Spokesman for Yemeni armed forces said: Saudi fighters carried out 130 airstrikes in the past 24 hours on civilian targets in the capital Sana'a and in the provinces of Jawf, Taiz, Saada, Lahj, Hajjah and Hudaydah. These strikes were carried out by F-15 and Typhoon fighters that had taken off from the bases of Khamis Mushait and Taif. Following these strikes, dozens were killed and wounded, most of them women and children. Including these strikes, the total number of air and missile strikes by the US and Saudi Arabia against Yemen since the beginning of the escalation has reached 8,430.",
+      "has_figures": true,
+      "figures_examples": [
+        "24 hours"
+      ]
+    },
+    {
+      "id": "telegram:iribnews/378865",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T18:02:49Z",
+      "title": "کره‌جنوبی درپی توازن بین شرق و غرب: هم به چین نیاز داریم و هم به آمریکا 🔹 لی جائه‌میونگ، رئیس‌جمهور کره…",
+      "url": "https://t.me/iribnews/378865",
+      "summary": "کره‌جنوبی درپی توازن بین شرق و غرب: هم به چین نیاز داریم و هم به آمریکا 🔹 لی جائه‌میونگ، رئیس‌جمهور کره جنوبی، با اشاره به جایگاه چین در مناسبات اقتصادی کشورش، تأکید کرد که سئول نمی‌تواند روابط اقتصادی گسترده خود با پکن را نادیده بگیرد و در عین حال باید اتحاد راهبردی خود با آمریکا را نیز حفظ کند. 🔹 چین بزرگ‌ترین شریک تجاری کره جنوبی است و ما نمی‌توانیم روابط اقتصادی میان دو کشور را نادیده بگیریم. 🔹 در حالی که اتحاد کره جنوبی و آمریکا و روابط اقتصادی با این کشور را به‌عنوان پایه و اساس سیاست خارجی خود در نظر می‌گیریم، در موقعیتی قرار داریم که باید روابطمان با چین را نیز با دقت مدیریت کنیم. @iri",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/378865"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "South Korea seeks balance between east and west: we need both China and America",
+      "summary_en": "South Korea seeks balance between east and west: we need both China and America Lee Jae-myung, President of South Korea, with reference to China's position in his country's economic relations, stressed that Seoul cannot overlook its extensive economic relations with Beijing and at the same time must maintain its strategic alliance with America. China is South Korea's largest trading partner and we cannot overlook relations between the two countries. While we regard South Korea and America's alliance and economic relations with this country as the foundation and basis of our foreign policy, we are in a position where we must also carefully manage our relations with China.",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/378864",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T17:54:25Z",
+      "title": "🎦 پدیده آسمان صورتی در بروجن چهارمحال و بختیاری @iribnews",
+      "url": "https://t.me/iribnews/378864",
+      "summary": "🎦 پدیده آسمان صورتی در بروجن چهارمحال و بختیاری @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/378864"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Pink sky phenomenon in Brojen, Chaharmahal and Bakhtiari",
+      "summary_en": "Pink sky phenomenon in Brojen, Chaharmahal and Bakhtiari",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/378863",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T17:48:48Z",
+      "title": "نتانیاهو به آیزنکوت: ما جایی نمی‌رویم، خیابان‌ها را به آتش می‌کشیم 🔹 شبکه ۱۲ تلویزیون اسرائیل گزارش داد که…",
+      "url": "https://t.me/iribnews/378863",
+      "summary": "نتانیاهو به آیزنکوت: ما جایی نمی‌رویم، خیابان‌ها را به آتش می‌کشیم 🔹 شبکه ۱۲ تلویزیون اسرائیل گزارش داد که گفت‌وگوی میان نخست‌وزیر برکنارشده و نخست‌وزیر جدید اسرائیل در جریان تحویل قدرت، «بسیار تند» بوده است. 🔹 طبق گزارش‌ها، نتانیاهو به آیزنکوت گفته است: «شما…",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/378863"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Netanyahu to Eisenkot: We are going nowhere, we will set the streets on fire",
+      "summary_en": "Netanyahu to Eisenkot: We are going nowhere, we will set the streets on fire Channel 12 of Israeli television reported that the conversation between the former and current Prime Minister of Israel during the transfer of power was \"extremely intense\". According to reports, Netanyahu told Eisenkot: \"You...",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:defapress_ir/75108",
+      "source": "Regime channels",
+      "source_detail": "Defa Press — IRGC-affiliated defence press · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T17:37:45Z",
+      "title": "💢 گفتگوی تلفنی وزرای امور خارجه ایران و پاکستان 🔸 سیدعباس عراقچی وزیر امور خارجه کشورمان عصر امروز شنبه با…",
+      "url": "https://t.me/defapress_ir/75108",
+      "summary": "💢 گفتگوی تلفنی وزرای امور خارجه ایران و پاکستان 🔸 سیدعباس عراقچی وزیر امور خارجه کشورمان عصر امروز شنبه با محمد اسحاق دار معاون نخست وزیر و وزیر امور خارجه پاکستان در خصوص برخی مسائل دو جانبه و آخرین تحولات منطقه ای به صورت تلفنی گفتگو کرد. dnws.ir/003ilm @Defapress_ir",
+      "details": {
+        "channel_handle": "defapress_ir",
+        "channel_display": "Defa Press",
+        "language": "fa",
+        "post_id": "defapress_ir/75108"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Telephone call between Iranian and Pakistani foreign ministers",
+      "summary_en": "Telephone call between Iranian and Pakistani foreign ministers Seyyed Abbas Araghchi, Foreign Minister of our country, spoke by telephone this Saturday afternoon with Muhammad Ishaq Dar, Deputy Prime Minister and Foreign Minister of Pakistan, regarding bilateral issues and the latest regional developments.",
+      "has_figures": false
+    },
+    {
+      "id": "iranintl:https://www.iranintl.com/en/202612192554",
+      "source": "Iran International",
+      "source_detail": "Opposition outlet, London",
+      "source_tier": 3,
+      "category": "iran-news",
+      "published_at": "2026-12-19T17:33:21Z",
+      "title": "Iran’s new ‘Blue Girl’ wins hearts after defying stadium security",
+      "url": "https://www.iranintl.com/en/202612192554",
+      "summary": "A 13-year-old Iranian girl who ran onto a football pitch to hug her favorite player and warned security officers against touching her has won widespread admiration in a country where women were barred from attending men’s football matches for decades.",
+      "details": {},
+      "tags": [
+        "iran-domestic"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/378862",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T17:29:10Z",
+      "title": "🎦 ایران جوان، از گلایه‌های مردمی تا خبرهای خوب حوزه‌ی جمعیت @iribnews",
+      "url": "https://t.me/iribnews/378862",
+      "summary": "🎦 ایران جوان، از گلایه‌های مردمی تا خبرهای خوب حوزه‌ی جمعیت @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/378862"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Young Iran: from public grievances to good news in the demographic sphere",
+      "summary_en": "Young Iran: from public grievances to good news in the demographic sphere",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/378861",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T17:23:53Z",
+      "title": "🎦 اگر بود، امشب، دو ساله می‌شد 🔹 روایت‌های مردمی در دومین سالروز تولد نوه رهبر شهید انقلاب @iribnews",
+      "url": "https://t.me/iribnews/378861",
+      "summary": "🎦 اگر بود، امشب، دو ساله می‌شد 🔹 روایت‌های مردمی در دومین سالروز تولد نوه رهبر شهید انقلاب @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/378861"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "If he had lived, tonight he would be two years old - Public accounts on the second anniversary of the birth of the Supreme Leader's grandson, the martyr of the revolution",
+      "summary_en": "If he had lived, tonight he would be two years old - Public accounts on the second anniversary of the birth of the Supreme Leader's grandson, the martyr of the revolution",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/378860",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T17:22:44Z",
+      "title": "پیام تسلیت رهبر معظّم انقلاب در پی درگذشت دکتر سیّدعلیرضا مرندی 🔹 حضرت آیت‌الله سیّدمجتبی حسینی خامنه‌ای رهبر…",
+      "url": "https://t.me/iribnews/378860",
+      "summary": "پیام تسلیت رهبر معظّم انقلاب در پی درگذشت دکتر سیّدعلیرضا مرندی 🔹 حضرت آیت‌الله سیّدمجتبی حسینی خامنه‌ای رهبر انقلاب اسلامی در پیامی با تسلیت درگذشت استاد ارجمند دکتر سیّدعلیرضا مرندی، به خدمات علمی، اجرایی و تقنینی آن مرحوم به مردم و کشور اشاره و خاطرنشان…",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/378860"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Condolence message from the Supreme Leader following the death of Dr Seyyed Alireza Marandi",
+      "summary_en": "Condolence message from the Supreme Leader following the death of Dr Seyyed Alireza Marandi Ayatollah Seyyed Mujtaba Hosseini Khamenei, Supreme Leader of the Islamic Revolution, in a message expressing condolences on the death of esteemed professor Dr Seyyed Alireza Marandi, referred to that late figure's scientific, executive and legislative services to the people and country and noted...",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:rahbar_ir/1589",
+      "source": "Regime channels",
+      "source_detail": "Khamenei’s office — Iran Supreme Leader · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T17:18:59Z",
+      "title": "🗒 همراه دیرین رهبر عظیم‌الشّأن شهید ✏️ دکتر مرندی دهه‌ها از عمر ارزشمند خویش را وقف پیشرفت امور پزشکی کشور و…",
+      "url": "https://t.me/rahbar_ir/1589",
+      "summary": "🗒 همراه دیرین رهبر عظیم‌الشّأن شهید ✏️ دکتر مرندی دهه‌ها از عمر ارزشمند خویش را وقف پیشرفت امور پزشکی کشور و خدمت به مردم کرده و در شکل‌گیری و توسعۀ شبکۀ سلامت و بهداشت و درمان, نقشی تعیین‌کننده داشتند. آن مرحوم، علاوه بر چندین دوره تصدّی وزارت بهداشت و قریب دو دهه ریاست فرهنگستان علوم پزشکی و دیگر مسئولیّت‌های «علمی، اجرایی و تقنینی»، از معتَمَدان و همراهان دیرین رهبر عظیم‌الشّأن شهید(رضوان‌الله‌علیه) بودند که این، خود افتخاری بزرگ بشمار می‌آید ✍️ رهبر معظّم انقلاب | ۲۸/آذر/۱۴۰۵ ▪️ #سخن_نگاشت 💻 @Rahbar_ir",
+      "details": {
+        "channel_handle": "rahbar_enghelab_ir",
+        "channel_display": "Khamenei’s office",
+        "language": "fa",
+        "post_id": "rahbar_ir/1589"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Long-time companion of the great martyr leader - Dr Marandi dedicated decades of his precious life to the advancement of medical affairs in the country and service to the people",
+      "summary_en": "Long-time companion of the great martyr leader - Dr Marandi dedicated decades of his precious life to the advancement of medical affairs in the country and service to the people and played a decisive role in shaping and developing the health, sanitation and treatment network. That late figure, besides several terms as Health Minister and nearly two decades as head of the Academy of Medical Sciences and other \"scientific, executive and legislative\" responsibilities, was among the trusted companions and long-time associates of the great martyr leader (may God's blessings be upon him), which in itself is considered a great honour. The Supreme Leader of the Revolution | 28 Azar 1405",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/378859",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T17:17:01Z",
+      "title": "🎦 گرم کردن خیابان به قیمت سرد شدن خانه و تعطیلی کارخانه، گرماتاب‌ها بلای جان گاز! @iribnews",
+      "url": "https://t.me/iribnews/378859",
+      "summary": "🎦 گرم کردن خیابان به قیمت سرد شدن خانه و تعطیلی کارخانه، گرماتاب‌ها بلای جان گاز! @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/378859"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Heating the streets at the cost of cold homes and factory closures - space heaters, the death knell of gas!​",
+      "summary_en": "Heating the streets at the cost of cold homes and factory closures - space heaters, the death knell of gas!",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/378858",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T17:10:09Z",
+      "title": "🎦 دورهمی بزرگ پدربزرگ‌ها و نوه‌ها به یاد پدربزرگ و نوه شهید ایران 🔹 یکشنبه ٢٩ آذر 🔹 ساعت ١٨ الی ٢٠ 🔹 باغ کتاب…",
+      "url": "https://t.me/iribnews/378858",
+      "summary": "🎦 دورهمی بزرگ پدربزرگ‌ها و نوه‌ها به یاد پدربزرگ و نوه شهید ایران 🔹 یکشنبه ٢٩ آذر 🔹 ساعت ١٨ الی ٢٠ 🔹 باغ کتاب تهران @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/378858"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Grand gathering of grandfathers and grandchildren in memory of grandfather and grandson, martyr of Iran - Sunday 29 Azar - 18 to 20 o'clock - Tehran Book Garden",
+      "summary_en": "Grand gathering of grandfathers and grandchildren in memory of grandfather and grandson, martyr of Iran - Sunday 29 Azar - 18 to 20 o'clock - Tehran Book Garden",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:defapress_ir/75107",
+      "source": "Regime channels",
+      "source_detail": "Defa Press — IRGC-affiliated defence press · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T17:03:06Z",
+      "title": "💢 صنعا: پاسخ مناسبی به جنایت عربستان علیه غیرنظامیان خواهیم داد 🔸 «عمر البخیتی» سخنگوی دولت یمن در صنعا گفت:…",
+      "url": "https://t.me/defapress_ir/75107",
+      "summary": "💢 صنعا: پاسخ مناسبی به جنایت عربستان علیه غیرنظامیان خواهیم داد 🔸 «عمر البخیتی» سخنگوی دولت یمن در صنعا گفت: عربستان به ارتکاب هولناک‌ترین جنایت‌ها علیه غیرنظامیان اعم از زنان، کودکان و سالخوردگان در استان‌های مختلف ادامه می‌دهد. 🔸 عربستان پاسخ مناسب به جنایاتش علیه غیرنظامیان را در عمق خاک خود دریافت خواهد کرد. 🔸 این جنایت نیز در ادامه صد‌ها جنایتی است که عربستان در طول ۱۲ سال گذشته هر روز مرتکب این جنایت‌ها علیه مردم یمن می‌شود؛ تجاوزات و محاصره‌ای که خشم مردم یمن را برانگیخته و نیرو‌های مسلح آن را به وارد کردن ضربات دردناک علیه عربستان وادار کرده است. dnws.ir/003ili @Defapress_ir",
+      "details": {
+        "channel_handle": "defapress_ir",
+        "channel_display": "Defa Press",
+        "language": "fa",
+        "post_id": "defapress_ir/75107"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Sana'a: We will give a fitting response to Saudi's crime against civilians",
+      "summary_en": "Sana'a: We will give a fitting response to Saudi's crime against civilians Umar al-Bukhiti, spokesman for the Yemeni government in Sana'a, said: Saudi Arabia continues to commit the most horrific crimes against civilians, including women, children and the elderly in various provinces. Saudi Arabia will receive a fitting response to its crimes against civilians in its own soil. This crime is also a continuation of hundreds of crimes that Saudi Arabia has been committing every day over the past 12 years against the Yemeni people; aggressions and blockades that have aroused the anger of the Yemeni people and driven the armed forces to inflict painful blows against Saudi Arabia.",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/378857",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T17:03:05Z",
+      "title": "🎦 غزه زیر آب در اوج سرما 🔹 سخنگوی جنبش حماس: تا زمانی که غزه غرق در آب است، صلح معنایی ندارد و نمی‌توان از…",
+      "url": "https://t.me/iribnews/378857",
+      "summary": "🎦 غزه زیر آب در اوج سرما 🔹 سخنگوی جنبش حماس: تا زمانی که غزه غرق در آب است، صلح معنایی ندارد و نمی‌توان از پیشرفت واقعی در اجرای «طرح صلح غزه » سخن گفت @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/378857"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Gaza flooded in the depths of winter - Hamas spokesman: As long as Gaza is flooded with water, peace has no meaning and one cannot speak of real progress in implementing the \"Gaza peace plan\"",
+      "summary_en": "Gaza flooded in the depths of winter - Hamas spokesman: As long as Gaza is flooded with water, peace has no meaning and one cannot speak of real progress in implementing the \"Gaza peace plan\"",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/378855",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T16:58:30Z",
+      "title": "🎦 تجمعات مردمی در جنوب عراق در حمایت از مقاومت 🔹 در ادامه تجمعات مردمی در عراق، استان‌های بصره و میسان در…",
+      "url": "https://t.me/iribnews/378855",
+      "summary": "🎦 تجمعات مردمی در جنوب عراق در حمایت از مقاومت 🔹 در ادامه تجمعات مردمی در عراق، استان‌های بصره و میسان در جنوب عراق نیز شاهد حضور گسترده حامیان کتائب حزب‌الله در خیابان‌ها بودند. @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/378855"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Popular gatherings in southern Iraq in support of resistance",
+      "summary_en": "Popular gatherings in southern Iraq in support of resistance In continuation of popular gatherings in Iraq, the provinces of Basra and Maysan in southern Iraq also witnessed widespread presence of supporters of Kata'ib Hezbollah in the streets.",
+      "has_figures": false
+    },
+    {
+      "id": "x_via_rssapp:eadecad75a84f332aaadb9a2990da8e1",
+      "source": "CENTCOM",
+      "source_detail": "U.S. Central Command · X (via rss.app)",
+      "source_tier": 2,
+      "category": "centcom-x",
+      "published_at": "2026-12-19T16:55:00Z",
+      "title": "A U.S. Air Force F-16 Fighting Falcon takes off at sunset from a base in the Middle East.— U.S. Central…",
+      "url": "https://x.com/CENTCOM/status/2134331684703420615",
+      "summary": "A U.S. Air Force F-16 Fighting Falcon takes off at sunset from a base in the Middle East.— U.S. Central Command (@CENTCOM) Dec 19, 2026",
+      "details": {
+        "handle": "@CENTCOM"
+      },
+      "tags": [
+        "x-twitter",
+        "official-body",
+        "claim"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "iranintl:https://www.iranintl.com/en/202612197211",
+      "source": "Iran International",
+      "source_detail": "Opposition outlet, London",
+      "source_tier": 3,
+      "category": "iran-news",
+      "published_at": "2026-12-19T16:54:10Z",
+      "title": "Iran’s missiles and drones, not mines, disrupt oil shipments through Hormuz",
+      "url": "https://www.iranintl.com/en/202612197211",
+      "summary": "Iranian missile and drone attacks are disrupting oil shipments through the Strait of Hormuz, CNN reported maritime experts, while an AFP review of some 200 attacks found no evidence supporting Tehran’s repeated claims that vessels had struck naval mines.",
+      "details": {},
+      "tags": [
+        "iran-domestic"
+      ],
+      "has_figures": true,
+      "figures_examples": [
+        "200 attacks"
+      ]
+    },
+    {
+      "id": "telegram:iribnews/378854",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T16:41:11Z",
+      "title": "گفتگوی تلفنی وزرای خارجه ایران و پاکستان 🔹 سیدعباس عراقچی وزیر امور خارجه کشورمان عصر امروز شنبه با محمد…",
+      "url": "https://t.me/iribnews/378854",
+      "summary": "گفتگوی تلفنی وزرای خارجه ایران و پاکستان 🔹 سیدعباس عراقچی وزیر امور خارجه کشورمان عصر امروز شنبه با محمد اسحاق دار معاون نخست وزیر و وزیر امور خارجه پاکستان در خصوص برخی مسائل دو جانبه و آخرین تحولات منطقه ای به صورت تلفنی گفتگو کرد. @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/378854"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Telephone call between Iranian and Pakistani foreign ministers",
+      "summary_en": "Telephone call between Iranian and Pakistani foreign ministers Seyyed Abbas Araghchi, Foreign Minister of our country, spoke by telephone this Saturday afternoon with Muhammad Ishaq Dar, Deputy Prime Minister and Foreign Minister of Pakistan, regarding bilateral issues and the latest regional developments.",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/378853",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T16:37:46Z",
+      "title": "🎦 برخورد خشن نیروهای امنیتی پاریس با دانش آموزان دبیرستانی 🔹 موج تازه‌ای از ناآرامی‌های دانش‌آموزان دبیرستانی…",
+      "url": "https://t.me/iribnews/378853",
+      "summary": "🎦 برخورد خشن نیروهای امنیتی پاریس با دانش آموزان دبیرستانی 🔹 موج تازه‌ای از ناآرامی‌های دانش‌آموزان دبیرستانی در فرانسه دوباره شعله‌ور شده است.  @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/378853"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Violent treatment by Paris security forces of high school students",
+      "summary_en": "Violent treatment by Paris security forces of high school students A fresh wave of high school student unrest in France has flared up again.",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:defapress_ir/75106",
+      "source": "Regime channels",
+      "source_detail": "Defa Press — IRGC-affiliated defence press · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T16:36:58Z",
+      "title": "💢 استقبال ۲ میلیون مخاطب از نمایش‌های میدانی کنگره‌ شهدا 🔸 سردار عبدالرضا آزادی، رئیس سازمان حفظ آثار و نشر…",
+      "url": "https://t.me/defapress_ir/75106",
+      "summary": "💢 استقبال ۲ میلیون مخاطب از نمایش‌های میدانی کنگره‌ شهدا 🔸 سردار عبدالرضا آزادی، رئیس سازمان حفظ آثار و نشر ارزش‌های دفاع مقدس سپاه، در دومین اجلاسیه شهدای تئاتر کشور با اشاره به نقش‌آفرینی هنرمندان در دوران دفاع مقدس اظهار داشت: چه سعادتمندند آنان که عشق و ارادت خود را به خداوند با جان و دل پیوند زدند و تا آخرین لحظه بر عهد و پیمان خود وفادار ماندند و سرانجام به مقام رفیع شهادت نائل آمدند. 🔸 در سال‌های ۱۴۰۱، ۱۴۰۳ و ۱۴۰۴، قریب به دو میلیون نفر از جوانان، مردم و علاقه‌مندان به هنر‌های نمایشی در سراسر کشور از نمایش‌های بزرگ میدانی که در چارچوب کنگره‌های شهدا برگزار شده است، بازدید کرده‌اند. این ",
+      "details": {
+        "channel_handle": "defapress_ir",
+        "channel_display": "Defa Press",
+        "language": "fa",
+        "post_id": "defapress_ir/75106"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Two million viewers welcomed field performances of Martyrs Congress",
+      "summary_en": "Two million viewers welcomed field performances of Martyrs Congress Brigadier General Abdolreza Azadi, head of the Organisation for the Preservation of the Values of Sacred Defence of the Sepah, at the second session of the country's theatre martyrs congress, referring to the role-playing of artists during the sacred defence period, stated: How blessed are those who bound their love and devotion to God with their souls and hearts, remained faithful to their covenant and promise until the last moment and finally attained the high status of martyrdom. In the years 1401, 1403 and 1404, nearly two million young people, citizens and enthusiasts of performing arts throughout the country visited the large field performances held as part of Martyrs Congresses. This",
+      "has_figures": false
+    },
+    {
+      "id": "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n4zwgtlyh42y",
+      "source": "Jerusalem Post",
+      "source_detail": "The Jerusalem Post · Bluesky",
+      "source_tier": 2,
+      "category": "jpost-bsky",
+      "published_at": "2026-12-19T16:27:25.018000Z",
+      "title": "Liberman says a ballistic missile can hit \"any point in Iran\" within 12 minutes, with no pilots or tankers. Critics say the Air Force…",
+      "url": "https://www.jpost.com/israel-news/article-918695",
+      "summary": "Liberman says a ballistic missile can hit \"any point in Iran\" within 12 minutes, with no pilots or tankers. Critics say the Air Force already has that. \n\nwww.jpost.com/israel-news/...",
+      "details": {
+        "handle": "thejerusalempost.bsky.social"
+      },
+      "tags": [
+        "bluesky",
+        "israeli-press",
+        "english"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/378852",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T16:24:45Z",
+      "title": "🎦 میانگین فروش نفت ایران در ۹ ماه گذشته چقدر بوده است؟ @iribnews",
+      "url": "https://t.me/iribnews/378852",
+      "summary": "🎦 میانگین فروش نفت ایران در ۹ ماه گذشته چقدر بوده است؟ @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/378852"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "What was Iran's average oil sales over the past 9 months?",
+      "summary_en": "What was Iran's average oil sales over the past 9 months?",
+      "has_figures": false
+    },
+    {
+      "id": "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n4zvjlllrz2r",
+      "source": "Jerusalem Post",
+      "source_detail": "The Jerusalem Post · Bluesky",
+      "source_tier": 2,
+      "category": "jpost-bsky",
+      "published_at": "2026-12-19T16:11:03.142000Z",
+      "title": "Yemen's Houthis said on Saturday that they had struck three power stations in Saudi Arabia's southwestern Jazan region.",
+      "url": "https://www.jpost.com/middle-east/article-918696",
+      "summary": "Yemen's Houthis said on Saturday that they had struck three power stations in Saudi Arabia's southwestern Jazan region. \nwww.jpost.com/middle-east/...",
+      "details": {
+        "handle": "thejerusalempost.bsky.social"
+      },
+      "tags": [
+        "bluesky",
+        "israeli-press",
+        "english"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/378851",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T16:10:21Z",
+      "title": "🎦 نخستین قسمت بسته خبری هوش مصنوعی «هوشآینده» منتشر شد 🔹 از قواعد کشورها برای هوش مصنوعی تا ویژگی‌های هوش…",
+      "url": "https://t.me/iribnews/378851",
+      "summary": "🎦 نخستین قسمت بسته خبری هوش مصنوعی «هوشآینده» منتشر شد 🔹 از قواعد کشورها برای هوش مصنوعی تا ویژگی‌های هوش مصنوعی داخلی @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/378851"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "First episode of artificial intelligence news package \"HushAyandeh\" released - From countries' rules for artificial intelligence to features of domestic artificial intelligence",
+      "summary_en": "First episode of artificial intelligence news package \"HushAyandeh\" released - From countries' rules for artificial intelligence to features of domestic artificial intelligence",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/378850",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T16:00:22Z",
+      "title": "انفجار مهیب در نیجریه 🔹 نشت گاز در یک تأسیسات گازی در لاگوس نیجریه منجر به زخمی شدن دست‌کم ۳ نفر شد. @iribnews",
+      "url": "https://t.me/iribnews/378850",
+      "summary": "انفجار مهیب در نیجریه 🔹 نشت گاز در یک تأسیسات گازی در لاگوس نیجریه منجر به زخمی شدن دست‌کم ۳ نفر شد. @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/378850"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Huge explosion in Nigeria",
+      "summary_en": "Huge explosion in Nigeria Gas leak at a gas facility in Lagos, Nigeria resulted in at least 3 people being wounded.",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:defapress_ir/75105",
+      "source": "Regime channels",
+      "source_detail": "Defa Press — IRGC-affiliated defence press · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T15:59:34Z",
+      "title": "💢 انفجار دو نفتکش متخلف در شرق تنگه هرمز؛ شمار نفتکش‌های حادثه‌دیده به چهار فروند رسید 🔸 روابط عمومی نیروی…",
+      "url": "https://t.me/defapress_ir/75105",
+      "summary": "💢 انفجار دو نفتکش متخلف در شرق تنگه هرمز؛ شمار نفتکش‌های حادثه‌دیده به چهار فروند رسید 🔸 روابط عمومی نیروی دریایی سپاه: طی ساعات گذشته، دو فروند نفتکش متخلف هنگام انتقال نفت خام به روش کشتی‌به‌کشتی (STS) در شرق تنگه هرمز دچار انفجار و آتش‌سوزی شدند. با احتساب…",
+      "details": {
+        "channel_handle": "defapress_ir",
+        "channel_display": "Defa Press",
+        "language": "fa",
+        "post_id": "defapress_ir/75105"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Explosion of two smuggling tankers in eastern Strait of Hormuz; number of affected tankers reaches four",
+      "summary_en": "Explosion of two smuggling tankers in eastern Strait of Hormuz; number of affected tankers reaches four Public Relations of the Sepah Navy: In the past hours, two smuggling tankers caught fire and exploded while transferring crude oil by ship-to-ship (STS) transfer in the eastern Strait of Hormuz. Including...",
+      "has_figures": false
+    },
+    {
+      "id": "x_via_rssapp:42a52fe79f303dfff8d912a0701158e5",
+      "source": "Avichay Adraee",
+      "source_detail": "IDF Arabic spokesperson · X (via rss.app)",
+      "source_tier": 2,
+      "category": "idf-arabic-x",
+      "published_at": "2026-12-19T15:51:00Z",
+      "title": "لطالما عرف لبنان بحضارته وثقافته ورقي فنانيه، فبات يضرب المثل بهم، لا بل تحول جزء منهم إلى مدرسة تُعزّز القيم وتنشر الوعي. أتفهم ردّة فعلك هذه، سيدة نادين، في ضوء ما مررتِ به إثر تعرضك لهجوم أتباع حزب الشيطان قبل عام ونصف تقريبًا، ولكن أن \"تنزلي إلى هذا المستوى\" من أجل إرضائهم، أمر يحمل أكثر من علامة استفهام. أنا لا أطلب منك أن تؤيدي خطنا أو خط من يدعمنا، فالتعبير عن الرأي، ولو كان ضدنا، حقّ مشروع، ولكن بمستوى يعكس مكانتك أمام محبيك ومعجبيك، على أقل تقدير، فلا تنسي أن من بين الذين رأوكِ كثيرين ممن هم دون الثامنة عشرة. فهل هذه هي صورة المرأة والفنانة والأم اللبنانية التي تمثلينها؟ وكيف لو رأى أولادك القاصرون امرأة تعبر عن رأيها بهذا الشكل، ماذا سيكون ردك؟ وما موقف ابنك الدكتور المرموق من مستو",
+      "url": "https://x.com/AvichayAdraee/status/2134315601359171927",
+      "summary": "لطالما عرف لبنان بحضارته وثقافته ورقي فنانيه، فبات يضرب المثل بهم، لا بل تحول جزء منهم إلى مدرسة تُعزّز القيم وتنشر الوعي.\n\nأتفهم ردّة فعلك هذه، سيدة نادين، في ضوء ما مررتِ به إثر تعرضك لهجوم أتباع حزب الشيطان قبل عام ونصف تقريبًا، ولكن أن \"تنزلي إلى هذا المستوى\" من أجل إرضائهم، أمر يحمل أكثر من علامة استفهام. أنا لا أطلب منك أن تؤيدي خطنا أو خط من يدعمنا، فالتعبير عن الرأي، ولو كان ضدنا، حقّ مشروع، ولكن بمستوى يعكس مكانتك أمام محبيك ومعجبيك، على أقل تقدير، فلا تنسي أن من بين الذين رأوكِ كثيرين ممن هم دون الثامنة عشرة. فهل هذه هي صورة المرأة والفنانة والأم اللبنانية التي تمثلينها؟ وكيف لو رأى ",
+      "details": {
+        "handle": "@AvichayAdraee",
+        "language": "ar"
+      },
+      "tags": [
+        "x-twitter",
+        "official-body",
+        "claim"
+      ],
+      "title_en": "Lebanon has long been known for its civilisation and culture and the refinement of its artists, becoming an example, with some of them even becoming a school promoting values and raising awareness. I understand your reaction, Ms Nadine, in light of what you went through following your exposure to an attack by followers of the party of Satan about a year and a half ago, but to \"descend to this level\" to satisfy them is a matter that carries more than one question mark. I do not ask you to support our line or the line of those who support us, for expressing an opinion, even against us, is a legitimate right, but at a level that reflects your standing in the eyes of your admirers and fans, at minimum, so do not forget that among those who saw you are many who are under eighteen. So is this the image of the woman, artist and Lebanese mother that you represent? And what if",
+      "summary_en": "Lebanon has long been known for its civilisation and culture and the refinement of its artists, becoming an example, with some of them even becoming a school promoting values and raising awareness. I understand your reaction, Ms Nadine, in light of what you went through following your exposure to an attack by followers of the party of Satan about a year and a half ago, but to \"descend to this level\" to satisfy them is a matter that carries more than one question mark. I do not ask you to support our line or the line of those who support us, for expressing an opinion, even against us, is a legitimate right, but at a level that reflects your standing in the eyes of your admirers and fans, at minimum, so do not forget that among those who saw you are many who are under eighteen. So is this the image of the woman, artist and Lebanese mother that you represent? And what if you saw",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:defapress_ir/75104",
+      "source": "Regime channels",
+      "source_detail": "Defa Press — IRGC-affiliated defence press · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T15:46:33Z",
+      "title": "💢 انفجار دو نفتکش متخلف در شرق تنگه هرمز؛ شمار نفتکش‌های حادثه‌دیده به چهار فروند رسید 🔸 روابط عمومی نیروی…",
+      "url": "https://t.me/defapress_ir/75104",
+      "summary": "💢 انفجار دو نفتکش متخلف در شرق تنگه هرمز؛ شمار نفتکش‌های حادثه‌دیده به چهار فروند رسید 🔸 روابط عمومی نیروی دریایی سپاه: طی ساعات گذشته، دو فروند نفتکش متخلف هنگام انتقال نفت خام به روش کشتی‌به‌کشتی (STS) در شرق تنگه هرمز دچار انفجار و آتش‌سوزی شدند. با احتساب این دو شناور، شمار نفتکش‌های متخلفی که از بامداد امروز تاکنون در محدوده تنگه هرمز دچار انفجار شده‌اند، به چهار فروند رسید. 🔸 نیروی دریایی سپاه قاطعانه اعلام می‌کند: سراسر پهنه آبی تحت حاکمیت جمهوری اسلامی ایران، از غرب تا شرق تنگه هرمز، تحت اشراف اطلاعاتی این نیرو قرار دارد و رفتار شناورهای ناقض مقررات در این محدوده، بدون استثنا رصد و برر",
+      "details": {
+        "channel_handle": "defapress_ir",
+        "channel_display": "Defa Press",
+        "language": "fa",
+        "post_id": "defapress_ir/75104"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Explosion of two smuggling tankers in eastern Strait of Hormuz; number of affected tankers reaches four",
+      "summary_en": "Explosion of two smuggling tankers in eastern Strait of Hormuz; number of affected tankers reaches four Public Relations of the Sepah Navy: In the past hours, two smuggling tankers caught fire and exploded while transferring crude oil by ship-to-ship (STS) transfer in the eastern Strait of Hormuz. Including these two vessels, the number of smuggling tankers that have caught fire and exploded in the Strait of Hormuz from dawn today to now has reached four. The Sepah Navy firmly announces: the entire waterway under the sovereignty of the Islamic Republic of Iran, from west to east of the Strait of Hormuz, is under the information oversight of this force and the behaviour of vessels violating regulations in this area, without exception, is monitored and examined",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:defapress_ir/75103",
+      "source": "Regime channels",
+      "source_detail": "Defa Press — IRGC-affiliated defence press · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T15:35:59Z",
+      "title": "💢 پیام تسلیت رهبر معظّم انقلاب در پی درگذشت دکتر مرندی متن پیام رهبر معظّم انقلاب به این شرح است: 🔸 خبر…",
+      "url": "https://t.me/defapress_ir/75103",
+      "summary": "💢 پیام تسلیت رهبر معظّم انقلاب در پی درگذشت دکتر مرندی متن پیام رهبر معظّم انقلاب به این شرح است: 🔸 خبر ناگوار درگذشت دکتر «سیّدعلیرضا مرندی» دریافت گردید. ایشان دهه‌ها از عمر ارزشمند خویش را وقف پیشرفت امور پزشکی کشور و خدمت به مردم کرده و در شکل‌گیری و توسعۀ شبکۀ سلامت و بهداشت و درمان، نقشی تعیین‌کننده داشتند. 🔸 آن مرحوم، علاوه بر چندین دورۀ تصدّی وزارت بهداشت و قریب دو دهه ریاست فرهنگستان علوم پزشکی و دیگر مسئولیّت‌های «علمی، اجرایی و تقنینی»، از معتَمَدان و همراهان دیرین رهبر عظیم‌الشّأن شهید(رضوان‌الله‌علیه) بودند که این، خود افتخاری بزرگ بشمار می‌آید. 🔸 برخورداری از ایمان عمیق و هوشیاری",
+      "details": {
+        "channel_handle": "defapress_ir",
+        "channel_display": "Defa Press",
+        "language": "fa",
+        "post_id": "defapress_ir/75103"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Condolence message from the Supreme Leader following the death of Dr Marandi. Text of the Supreme Leader's message is as follows:",
+      "summary_en": "Condolence message from the Supreme Leader following the death of Dr Marandi. Text of the Supreme Leader's message is as follows: The unfortunate news of the death of Dr Seyyed Alireza Marandi has been received. That figure dedicated decades of his precious life to the advancement of medical affairs in the country and service to the people and played a decisive role in shaping and developing the health, sanitation and treatment network. That late figure, besides several terms as Health Minister and nearly two decades as head of the Academy of Medical Sciences and other \"scientific, executive and legislative\" responsibilities, was among the trusted associates and long-time companions of the great martyr leader (may God's blessings be upon him), which in itself is considered a great honour. Having deep faith and awareness",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:rahbar_ir/1588",
+      "source": "Regime channels",
+      "source_detail": "Khamenei’s office — Iran Supreme Leader · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T15:29:22Z",
+      "title": "📩 پیام تسلیت رهبر معظّم انقلاب در پی درگذشت دکتر سیّدعلیرضا مرندی 🗯 حضرت آیت‌الله سیّدمجتبی حسینی خامنه‌ای…",
+      "url": "https://t.me/rahbar_ir/1588",
+      "summary": "📩 پیام تسلیت رهبر معظّم انقلاب در پی درگذشت دکتر سیّدعلیرضا مرندی 🗯 حضرت آیت‌الله سیّدمجتبی حسینی خامنه‌ای رهبر انقلاب اسلامی در پیامی با تسلیت درگذشت استاد ارجمند دکتر سیّدعلیرضا مرندی، به خدمات علمی، اجرایی و تقنینی آن مرحوم به مردم و کشور اشاره و خاطرنشان کردند: معتَمَد رهبر عظیم‌الشّانِ شهید بودن و ایمان عمیق و هوشیاری و بصیرت انقلابی از ویژگی‌های برجستۀ این شخصیّت به‌یاد‌ماندنی بود. متن پیام رهبر معظّم انقلاب به این شرح است: 📝 بسم الله الرّحمن الرّحیم ▪️ خبر ناگوار درگذشت دکتر سیّدعلیرضا مرندی، دریافت گردید. ایشان دهه‌ها از عمر ارزشمند خویش را وقف پیشرفت امور پزشکی کشور و خدمت به مردم کرد",
+      "details": {
+        "channel_handle": "rahbar_enghelab_ir",
+        "channel_display": "Khamenei’s office",
+        "language": "fa",
+        "post_id": "rahbar_ir/1588"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Condolence message from the Supreme Leader following the death of Dr Seyyed Alireza Marandi",
+      "summary_en": "Condolence message from the Supreme Leader following the death of Dr Seyyed Alireza Marandi Ayatollah Seyyed Mujtaba Hosseini Khamenei, Supreme Leader of the Islamic Revolution, in a message expressing condolences on the death of esteemed professor Dr Seyyed Alireza Marandi, referred to that late figure's scientific, executive and legislative services to the people and country and noted: being a trusted associate of the great martyr leader and having deep faith, awareness and revolutionary insight were prominent features of this memorable personality. The text of the Supreme Leader's message is as follows: In the name of God, the Compassionate, the Merciful. The unfortunate news of the death of Dr Seyyed Alireza Marandi has been received. That figure dedicated decades of his precious life to the advancement of medical affairs in the country and service to the people",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:defapress_ir/75102",
+      "source": "Regime channels",
+      "source_detail": "Defa Press — IRGC-affiliated defence press · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T15:25:01Z",
+      "title": "💢 داوران بخش‌های مختلف نوزدهمین دوره جایزه ادبی جلال آل‌احمد معرفی شدند 🔸 اسامی داوران نوزدهمین دوره جایزه…",
+      "url": "https://t.me/defapress_ir/75102",
+      "summary": "💢 داوران بخش‌های مختلف نوزدهمین دوره جایزه ادبی جلال آل‌احمد معرفی شدند 🔸 اسامی داوران نوزدهمین دوره جایزه ادبی جلال آل‌احمد در ۶ بخش داستان بلند و رمان، مجموعه داستان کوتاه، نقد و پژوهش ادبی، مستندنگاری، بخش ویژه «قصه ایران» و ویرایش کتاب اعلام شد. dnws.ir/003ilE @Defapress_ir",
+      "details": {
+        "channel_handle": "defapress_ir",
+        "channel_display": "Defa Press",
+        "language": "fa",
+        "post_id": "defapress_ir/75102"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Judges for various sections of the nineteenth Jalal Al-e Ahmad Literary Prize announced",
+      "summary_en": "Judges for various sections of the nineteenth Jalal Al-e Ahmad Literary Prize announced The names of judges for the nineteenth Jalal Al-e Ahmad Literary Prize in 6 sections of long fiction and novels, short story collection, literary criticism and research, documentary writing, special section \"Stories of Iran\" and book editing have been announced.",
+      "has_figures": false
+    },
+    {
+      "id": "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n4zsgh3n6d2u",
+      "source": "Jerusalem Post",
+      "source_detail": "The Jerusalem Post · Bluesky",
+      "source_tier": 2,
+      "category": "jpost-bsky",
+      "published_at": "2026-12-19T15:15:36.571000Z",
+      "title": "A Lebanese newspaper says Eisenkot has agreed to an Israeli withdrawal from southern Lebanon in parallel with Hezbollah's disarmament. \"The…",
+      "url": "https://www.jpost.com/israel-news/article-918691",
+      "summary": "A Lebanese newspaper says Eisenkot has agreed to an Israeli withdrawal from southern Lebanon in parallel with Hezbollah's disarmament. \"The equation is simple: land for weapons,\" wrote the anti-Hezbollah Nidaa al-Watan. \n\nwww.jpost.com/israel-news/...",
+      "details": {
+        "handle": "thejerusalempost.bsky.social"
+      },
+      "tags": [
+        "bluesky",
+        "israeli-press",
+        "english"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "telegram:defapress_ir/75101",
+      "source": "Regime channels",
+      "source_detail": "Defa Press — IRGC-affiliated defence press · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T15:02:01Z",
+      "title": "💢 گفت‌وگوی صالحی‌امیری و عراقچی درباره توسعه همکاری‌های دیپلماتیک در حوزه گردشگری 🔸 وزیر میراث‌فرهنگی،…",
+      "url": "https://t.me/defapress_ir/75101",
+      "summary": "💢 گفت‌وگوی صالحی‌امیری و عراقچی درباره توسعه همکاری‌های دیپلماتیک در حوزه گردشگری 🔸 وزیر میراث‌فرهنگی، گردشگری و صنایع‌دستی در دیدار با وزیر امور خارجه، راهکار‌های تقویت تعاملات بین‌دستگاهی و بهره‌گیری از ظرفیت دیپلماسی خارجی برای توسعه گردشگری کشور را بررسی کرد. dnws.ir/003ilF @Defapress_ir",
+      "details": {
+        "channel_handle": "defapress_ir",
+        "channel_display": "Defa Press",
+        "language": "fa",
+        "post_id": "defapress_ir/75101"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Discussion between Salehi Amiri and Araghchi on developing diplomatic cooperation in tourism",
+      "summary_en": "Discussion between Salehi Amiri and Araghchi on developing diplomatic cooperation in tourism The Minister of Cultural Heritage, Tourism and Handicrafts met with the Foreign Minister to discuss solutions for strengthening inter-agency relations and utilising the capacity of foreign diplomacy to develop the country's tourism.",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:defapress_ir/75100",
+      "source": "Regime channels",
+      "source_detail": "Defa Press — IRGC-affiliated defence press · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T14:32:01Z",
+      "title": "💢 حماس: تجاوزات اسرائیل در کرانه باختری ادامه جنگ نسل‌کُشی است 🔸 یکی از رهبران جنبش حماس تأکید کرد که تشدید…",
+      "url": "https://t.me/defapress_ir/75100",
+      "summary": "💢 حماس: تجاوزات اسرائیل در کرانه باختری ادامه جنگ نسل‌کُشی است 🔸 یکی از رهبران جنبش حماس تأکید کرد که تشدید تجاوزات رژیم صهیونیستی علیه کرانه باختری، در ادامه جنگ نسل‌کُشی و طرح‌های کوچاندن اجباری فلسطینیان است. dnws.ir/003ilC @Defapress_ir",
+      "details": {
+        "channel_handle": "defapress_ir",
+        "channel_display": "Defa Press",
+        "language": "fa",
+        "post_id": "defapress_ir/75100"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Hamas: Israeli violations in the West Bank are a continuation of genocide war",
+      "summary_en": "Hamas: Israeli violations in the West Bank are a continuation of genocide war One of the leaders of the Hamas movement stressed that the escalation of violations by the Zionist regime against the West Bank is a continuation of genocide war and plans for the forced displacement of Palestinians.",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:defapress_ir/75099",
+      "source": "Regime channels",
+      "source_detail": "Defa Press — IRGC-affiliated defence press · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T14:02:16Z",
+      "title": "💢 پیام تسلیت رهبر انقلاب اسلامی در پی رحلت همسر آیت‌الله شیخ عیسی قاسم 🔸 حضرت آیت‌‍‌الله «سید مجتبی خامنه‌ای»…",
+      "url": "https://t.me/defapress_ir/75099",
+      "summary": "💢 پیام تسلیت رهبر انقلاب اسلامی در پی رحلت همسر آیت‌الله شیخ عیسی قاسم 🔸 حضرت آیت‌‍‌الله «سید مجتبی خامنه‌ای» رهبر معظم انقلاب اسلامی در پیامی درگذشت همسر آیت‌الله شیخ «عیسی قاسم» از علمای کشور بحرین را تسلیت گفتند. dnws.ir/003ilD @Defapress_ir",
+      "details": {
+        "channel_handle": "defapress_ir",
+        "channel_display": "Defa Press",
+        "language": "fa",
+        "post_id": "defapress_ir/75099"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Condolence message from the Supreme Leader of the Islamic Revolution following the death of the wife of Ayatollah Sheikh Isa Qassem",
+      "summary_en": "Condolence message from the Supreme Leader of the Islamic Revolution following the death of the wife of Ayatollah Sheikh Isa Qassem Ayatollah Seyyed Mujtaba Khamenei, Supreme Leader of the Islamic Revolution, in a message expressed condolences on the death of the wife of Ayatollah Sheikh Isa Qassem, one of the scholars of Bahrain.",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:defapress_ir/75098",
+      "source": "Regime channels",
+      "source_detail": "Defa Press — IRGC-affiliated defence press · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T13:53:01Z",
+      "title": "💢 دیدار غریب‌آبادی و ریابکوف؛ تأکید بر مخالفت با محدودسازی مسیر‌های تجاری و ترانزیتی ایران 🔸 معاونان وزیر…",
+      "url": "https://t.me/defapress_ir/75098",
+      "summary": "💢 دیدار غریب‌آبادی و ریابکوف؛ تأکید بر مخالفت با محدودسازی مسیر‌های تجاری و ترانزیتی ایران 🔸 معاونان وزیر امور خارجه جمهوری اسلامی ایران و روسیه در حاشیه نشست هماهنگ‌کنندگان ملی بریکس در هند دیدار کردند. 🔸 طرفین با بررسی آخرین تحولات منطقه‌ای و بین‌المللی، بر ضرورت توقف جنگ و درگیری‌ها، مخالفت با توسل به زور و تهدید، احترام به حاکمیت ملی و تمامیت ارضی کشور‌ها تأکید کردند. dnws.ir/003il9 @Defapress_ir",
+      "details": {
+        "channel_handle": "defapress_ir",
+        "channel_display": "Defa Press",
+        "language": "fa",
+        "post_id": "defapress_ir/75098"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Meeting between Gharibabadi and Ryabkov; emphasis on opposition to restricting Iran's commercial and transit routes",
+      "summary_en": "Meeting between Gharibabadi and Ryabkov; emphasis on opposition to restricting Iran's commercial and transit routes Deputy Foreign Ministers of the Islamic Republic of Iran and Russia met on the sidelines of the BRICS national coordinators meeting in India. The parties, by reviewing the latest regional and international developments, emphasised the necessity of stopping wars and conflicts, opposition to resorting to force and threats, and respect for the national sovereignty and territorial integrity of countries.",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:defapress_ir/75097",
+      "source": "Regime channels",
+      "source_detail": "Defa Press — IRGC-affiliated defence press · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T13:23:31Z",
+      "title": "💢 یحیی سریع: جیزان را به خاموشی کشاندیم 🔸 سخنگوی نیرو‌های مسلح یمن از حمله به چند نیروگاه برق در جیزان واقع…",
+      "url": "https://t.me/defapress_ir/75097",
+      "summary": "💢 یحیی سریع: جیزان را به خاموشی کشاندیم 🔸 سخنگوی نیرو‌های مسلح یمن از حمله به چند نیروگاه برق در جیزان واقع در جنوب عربستان خبر داد. dnws.ir/003il3 @Defapress_ir",
+      "details": {
+        "channel_handle": "defapress_ir",
+        "channel_display": "Defa Press",
+        "language": "fa",
+        "post_id": "defapress_ir/75097"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Yahya Saree: We plunged Jizan into darkness",
+      "summary_en": "Yahya Saree: We plunged Jizan into darkness Spokesman for Yemeni armed forces reported an attack on several power stations in Jizan located in southern Saudi Arabia.",
+      "has_figures": false
+    },
+    {
+      "id": "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n4zlchteef2y",
+      "source": "Jerusalem Post",
+      "source_detail": "The Jerusalem Post · Bluesky",
+      "source_tier": 2,
+      "category": "jpost-bsky",
+      "published_at": "2026-12-19T13:08:06.293937Z",
+      "title": "WATCH: IDF kills two Hezbollah terrorists on motorcycle in southern Lebanon",
+      "url": "https://bsky.app/profile/thejerusalempost.bsky.social/post/3n4zlchteef2y",
+      "summary": "WATCH: IDF kills two Hezbollah terrorists on motorcycle in southern Lebanon",
+      "details": {
+        "handle": "thejerusalempost.bsky.social"
+      },
+      "tags": [
+        "bluesky",
+        "israeli-press",
+        "english"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "telegram:defapress_ir/75096",
+      "source": "Regime channels",
+      "source_detail": "Defa Press — IRGC-affiliated defence press · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T12:53:10Z",
+      "title": "💢 موسوی مقدم: بهره‌گیری از ظرفیت نخبگانی دانشگاه‌های برتر در طرح‌های فرهنگی بنیاد شهید لازم است 🔸 نماینده ولی…",
+      "url": "https://t.me/defapress_ir/75096",
+      "summary": "💢 موسوی مقدم: بهره‌گیری از ظرفیت نخبگانی دانشگاه‌های برتر در طرح‌های فرهنگی بنیاد شهید لازم است 🔸 نماینده ولی فقیه در بنیاد شهید و امور ایثارگران با تأکید بر تغییرات ساختاری در جامعه ایثارگری و افزایش آمار شهدای متأهل، خواستار تدوین برنامه‌های «زودبازده» و نظام‌مند برای استعدادیابی فرزندان ۱۳ تا ۱۸ ساله شهدا شد و بر نقش پشتیبانی بنیاد در مسیر پیشرفت علمی این یادگاران تأکید کرد. dnws.ir/003iky @Defapress_ir",
+      "details": {
+        "channel_handle": "defapress_ir",
+        "channel_display": "Defa Press",
+        "language": "fa",
+        "post_id": "defapress_ir/75096"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Mousavi Moghadam: Utilising the talent potential of top universities in the Martyrs Foundation's cultural plans is necessary",
+      "summary_en": "Mousavi Moghadam: Utilising the talent potential of top universities in the Martyrs Foundation's cultural plans is necessary Representative of the Supreme Leader at the Martyrs Foundation and Veterans Affairs, while emphasising structural changes in the veteran community and increasing the number of married martyrs, called for drafting \"quick-yielding\" and systematic programmes for identifying talents among 13 to 18 year old children of martyrs and emphasised the Foundation's supporting role in the path of scientific progress of these memorials.",
+      "has_figures": false
+    },
+    {
+      "id": "x_via_rssapp:90c5081002b21d3389cbd26e362c99ac",
+      "source": "Manni Fabian",
+      "source_detail": "Times of Israel · military correspondent · X (via rss.app)",
+      "source_tier": 2,
+      "category": "manniefabian-x",
+      "published_at": "2026-12-19T12:48:00Z",
+      "title": "The IDF says its strike in southern Lebanon yesterday killed two Hezbollah operatives who were riding toward the military's buffer zone on a motorcycle. The military says that on Friday it spotted two Hezbollah operatives riding on a motorcycle near the village of Dimashqiyeh, \"near the security zone where IDF troops are operating in southern Lebanon.\" Following the identification, the pair were targeted and killed in a drone strike, the army says, adding that it carried out the strike \"to remove the threat.\"",
+      "url": "https://x.com/manniefabian/status/2134269647499165923",
+      "summary": "The IDF says its strike in southern Lebanon yesterday killed two Hezbollah operatives who were riding toward the military's buffer zone on a motorcycle.\n\nThe military says that on Friday it spotted two Hezbollah operatives riding on a motorcycle near the village of Dimashqiyeh, \"near the security zone where IDF troops are operating in southern Lebanon.\"\n\nFollowing the identification, the pair were targeted and killed in a drone strike, the army says, adding that it carried out the strike \"to remove the threat.\" \nVideo\n  Emanuel (Mannie) Fabian (@manniefabian)An Israeli drone strike in southern",
+      "details": {
+        "handle": "@manniefabian"
+      },
+      "tags": [
+        "x-twitter",
+        "journalist"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "telegram:rahbar_ir/1587",
+      "source": "Regime channels",
+      "source_detail": "Khamenei’s office — Iran Supreme Leader · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T12:32:53Z",
+      "title": "🖼 فقیه و اصولیِ مبرّز و عالم متّقی ✏️ فقیه و اصولیِ مبرّز، عالم متّقی و زاهد، حضرت آیة‌الله سیّدمحسن خرّازی…",
+      "url": "https://t.me/rahbar_ir/1587",
+      "summary": "🖼 فقیه و اصولیِ مبرّز و عالم متّقی ✏️ فقیه و اصولیِ مبرّز، عالم متّقی و زاهد، حضرت آیة‌الله سیّدمحسن خرّازی رضوان‌الله تعالی‌علیه سالیانی دراز را مجدّانه در تحقیق و تدریس و تحکیم مبانی سپری نمودند و در عین دارا بودن مرتبه‌ای والا از علم که از مطالعهٔ کتب ایشان به‌دست می‌آید، آن‌چنان‌که از سیرهٔ سَلف صالح هم مشهود گشته، با این امر، زاهدانه برخورد می‌نمودند. ✍ رهبر معظّم انقلاب | ۲۸ /آذر/۱۴۰۵ ▪️ #لوح 💻 @Rahbar_ir",
+      "details": {
+        "channel_handle": "rahbar_enghelab_ir",
+        "channel_display": "Khamenei’s office",
+        "language": "fa",
+        "post_id": "rahbar_ir/1587"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Distinguished jurist and jurisprudent and devout scholar - Ayatollah Seyyed Mohsen Khazaei spent long years painstakingly in research, teaching and strengthening foundations",
+      "summary_en": "Distinguished jurist and jurisprudent and devout scholar - Ayatollah Seyyed Mohsen Khazaei spent long years painstakingly in research, teaching and strengthening foundations and whilst possessing a high rank in learning which is obtained from studying his books, as has also been evident from the conduct of the righteous predecessors, treated this matter with ascetic zeal. The Supreme Leader of the Revolution | 28 Azar 1405",
+      "has_figures": false
+    },
+    {
+      "id": "x_via_rssapp:a2242db0d9177e6ae495c815e4a5a475",
+      "source": "Manni Fabian",
+      "source_detail": "Times of Israel · military correspondent · X (via rss.app)",
+      "source_tier": 2,
+      "category": "manniefabian-x",
+      "published_at": "2026-12-19T12:24:00Z",
+      "title": "An Israeli drone strike in southern Lebanon yesterday killed two people, Lebanese media reports, after their bodies were recovered today. The strike took place near the village of Jarmaq, not far from the Ali Taher Ridge. The IDF says it targeted suspects who approached the military's south Lebanon buffer zone, with further details to be provided later. Additionally, a strike was reported a short while ago in the nearby town of Kfar Tebnit, located within the buffer zone. The army says the strike comes as part of routine activities to “remove threats” to troops stationed in the area.",
+      "url": "https://x.com/manniefabian/status/2134263529406423081",
+      "summary": "An Israeli drone strike in southern Lebanon yesterday killed two people, Lebanese media reports, after their bodies were recovered today.\n\nThe strike took place near the village of Jarmaq, not far from the Ali Taher Ridge.\n\nThe IDF says it targeted suspects who approached the military's south Lebanon buffer zone, with further details to be provided later.\n\nAdditionally, a strike was reported a short while ago in the nearby town of Kfar Tebnit, located within the buffer zone.\n\nThe army says the strike comes as part of routine activities to “remove threats” to troops stationed in the area.— Eman",
+      "details": {
+        "handle": "@manniefabian"
+      },
+      "tags": [
+        "x-twitter",
+        "journalist"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "telegram:defapress_ir/75085",
+      "source": "Regime channels",
+      "source_detail": "Defa Press — IRGC-affiliated defence press · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T12:18:46Z",
+      "title": "💢 مجلس خبرگان: تضعیف ولایت فقیه در جنگ، اقدام علیه امنیت ملی است 🔸 مجلس خبرگان رهبری در بیانیه‌ای، تضعیف…",
+      "url": "https://t.me/defapress_ir/75085",
+      "summary": "💢 مجلس خبرگان: تضعیف ولایت فقیه در جنگ، اقدام علیه امنیت ملی است 🔸 مجلس خبرگان رهبری در بیانیه‌ای، تضعیف ولایت فقیه در شرایط جنگی را اقدام علیه امنیت ملی دانست و خواستار برخورد قانونی با عوامل آن شد. 🔸 اصل ولایت فقیه از جمله مباحث بنیادین فقه سیاسی شیعه و از مسائل مهم در منظومه اندیشه حکمرانی اسلامی است که ریشه در مبانی امامت، نیابت عامه و قاعده حفظ نظام در عصر غیبت دارد. این اصل به استناد آیات و روایات، استمرار امامت معصومین (علیهم‌السلام)، ستون خیمه جامعه اسلامی و از اصول بنیادین قانون اساسی جمهوری اسلامی ایران می‌باشد. 🔸 مجلس خبرگان رهبری به عنوان امین امت و پاسدار بیدار حریم ولایت و مقوم ج",
+      "details": {
+        "channel_handle": "defapress_ir",
+        "channel_display": "Defa Press",
+        "language": "fa",
+        "post_id": "defapress_ir/75085"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Assembly of Experts: Weakening the guardianship of the jurist during war is an act against national security",
+      "summary_en": "Assembly of Experts: Weakening the guardianship of the jurist during war is an act against national security The Assembly of Experts under the Supreme Leader, in a statement, considered the weakening of the guardianship of the jurist in wartime an act against national security and called for legal action against its perpetrators. The principle of guardianship of the jurist is among the fundamental subjects of Shia political jurisprudence and among important matters in the system of Islamic governance thought, rooted in the foundations of imamate, general vicegerency and the rule of protecting the system in the era of occultation. This principle, based on verses and narrations, the continuation of the imamate of the infallibles (peace be upon them), the pillar of the Islamic community's tent and one of the fundamental principles of the Islamic Republic of Iran's constitution. The Assembly of Experts, as the custodian of the nation and vigilant guardian of the sanctity of guardianship and the upholder of j",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:defapress_ir/75084",
+      "source": "Regime channels",
+      "source_detail": "Defa Press — IRGC-affiliated defence press · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T12:06:56Z",
+      "title": "💢 درگیری دولت لهستان با ورثه هیتلر/ مازوخیسم اروپایی لُخت می‌شود 🔸 اظهارات جنجالی یکی از رهبران حزب…",
+      "url": "https://t.me/defapress_ir/75084",
+      "summary": "💢 درگیری دولت لهستان با ورثه هیتلر/ مازوخیسم اروپایی لُخت می‌شود 🔸 اظهارات جنجالی یکی از رهبران حزب «آلترناتیو برای آلمان» مبنی بر زیاده‌روی متفقین در بمباران آلمان در جریان جنگ جهانی دوم، خشم دولت لهستان را برانگیخت. 🔸 «آلیس وایدل» یکی از رهبران حزب «آلترناتیو برای آلمان» در برنامه گفت‌وگوی «مارکوس لانتس» در شبکه «زد‌دی‌اف» حملات متفقین به آلمان از جمله حمله به شهر «درسدن» را «جنایت علیه بشریت» نامید. واکنش طرف لهستانی به این اظهارات تند و بی‌سابقه بود. «رادوسلاو سیکورسکی» وزیر خارجه لهستان، در شبکه اجتماعی ایکس با یادآوری بمباران شهر لهستانی «ویلون» توسط ارتش آلمان نازی، از وایدل تقاضا کرد ت",
+      "details": {
+        "channel_handle": "defapress_ir",
+        "channel_display": "Defa Press",
+        "language": "fa",
+        "post_id": "defapress_ir/75084"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Polish government clash with heir of Hitler / European masochism is coming to light",
+      "summary_en": "Polish government clash with heir of Hitler / European masochism is coming to light Controversial statements by one of the leaders of the \"Alternative for Germany\" party regarding the excess of the Allies in bombing Germany during the Second World War has provoked the anger of the Polish government. Alice Weidel, one of the leaders of the \"Alternative for Germany\" party, in a talk show programme with Markus Lanz on the \"ZDF\" network, called the Allied attacks on Germany, including the attack on the city of Dresden, a \"crime against humanity\". The Polish side's reaction to these statements was sharp and unprecedented. Radoslaw Sikorski, Foreign Minister of Poland, on the social network X, by recalling the bombing of the Polish city of Wielun by the Nazi German army, called on Weidel to",
+      "has_figures": false
+    },
+    {
+      "id": "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n4zhse4us225",
+      "source": "Jerusalem Post",
+      "source_detail": "The Jerusalem Post · Bluesky",
+      "source_tier": 2,
+      "category": "jpost-bsky",
+      "published_at": "2026-12-19T12:05:25.147000Z",
+      "title": "Questions remain about who could replace UNIFIL and assume its responsibilities, and whether the Lebanese army can fully assume control of…",
+      "url": "https://www.jpost.com/jerusalem-report/article-918240",
+      "summary": "Questions remain about who could replace UNIFIL and assume its responsibilities, and whether the Lebanese army can fully assume control of southern Lebanon.\nwww.jpost.com/jerusalem-re...",
+      "details": {
+        "handle": "thejerusalempost.bsky.social"
+      },
+      "tags": [
+        "bluesky",
+        "israeli-press",
+        "english"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n4zhn33j3v2y",
+      "source": "Jerusalem Post",
+      "source_detail": "The Jerusalem Post · Bluesky",
+      "source_tier": 2,
+      "category": "jpost-bsky",
+      "published_at": "2026-12-19T12:02:27.935000Z",
+      "title": "Analysis: The global strategy for restoring Lebanese sovereignty assumes that strengthening the state will weaken Hezbollah, but…",
+      "url": "https://www.jpost.com/jerusalem-report/article-918238",
+      "summary": "Analysis: The global strategy for restoring Lebanese sovereignty assumes that strengthening the state will weaken Hezbollah, but reconstruction efforts in southern Lebanon reveal a dangerous contradiction at the heart of this policy. \n\nwww.jpost.com/jerusalem-re...",
+      "details": {
+        "handle": "thejerusalempost.bsky.social"
+      },
+      "tags": [
+        "bluesky",
+        "israeli-press",
+        "english"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "telegram:defapress_ir/75083",
+      "source": "Regime channels",
+      "source_detail": "Defa Press — IRGC-affiliated defence press · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T11:48:56Z",
+      "title": "💢 واکنش بقایی به خودکشی گروهبان آمریکایی 🔸 سخنگوی وزارت امور خارجه نوشت: روز ۲۸ فوریه یعنی دقیقا همان روزی که…",
+      "url": "https://t.me/defapress_ir/75083",
+      "summary": "💢 واکنش بقایی به خودکشی گروهبان آمریکایی 🔸 سخنگوی وزارت امور خارجه نوشت: روز ۲۸ فوریه یعنی دقیقا همان روزی که ۱۶۸ کودک معصوم و آموزگاران‌شان در مدرسه شجره‌طیبه میناب در حمله موشک‌های تاماهاک آمریکا قتل‌عام شدند، روز تولد ۲۴ سالگی گروهبان یکم نیروی هوایی آمریکا، «نایجل پاژاکوفسکی» بود. او به‌جای اینکه طبق برنامه قبلی به خانه برگردد، مجبور به ادامه مأموریت در جنگی وحشیانه شد که آن را غیرقانونی و ناموجه می‌دانست. او برای پدرش نوشت: «ما از چیزی دفاع نمی‌کنیم. ما داریم بچه‌ها را می‌کشیم.»، حقیقتی که دولت آمریکا همچنان بر پنهان نگاه داشتن آن اصرار دارد. 🔸 نایجل چند هفته پس از بازگشت به خانه، خودش را",
+      "details": {
+        "channel_handle": "defapress_ir",
+        "channel_display": "Defa Press",
+        "language": "fa",
+        "post_id": "defapress_ir/75083"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Baghayee's reaction to American sergeant's suicide",
+      "summary_en": "Baghayee's reaction to American sergeant's suicide Spokesman for the Foreign Ministry wrote: 28 February, the very day that 168 innocent children and their teachers at Shajare Tayyebah school in Minab were massacred in an attack by American Tomahawk missiles, was the 24th birthday of First Sergeant Nigel Pazarowski of the United States Air Force. Instead of returning home according to plan, he was forced to continue his mission in a savage war that he considered illegal and unjustified. He wrote to his father: \"We are not defending anything. We are killing children\", a truth that the United States government continues to insist on concealing. Nigel, a few weeks after returning home, took his own",
+      "has_figures": false
+    },
+    {
+      "id": "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n4zgu6ow2p2x",
+      "source": "Jerusalem Post",
+      "source_detail": "The Jerusalem Post · Bluesky",
+      "source_tier": 2,
+      "category": "jpost-bsky",
+      "published_at": "2026-12-19T11:48:33.001000Z",
+      "title": "US Senator Chris Coons, the new chair of the US Senate Foreign Relations Committee, said one of his first actions will be to examine how…",
+      "url": "https://www.jpost.com/american-politics/article-918689",
+      "summary": "US Senator Chris Coons, the new chair of the US Senate Foreign Relations Committee, said one of his first actions will be to examine how and why the war with Iran started. \n\nwww.jpost.com/american-pol...",
+      "details": {
+        "handle": "thejerusalempost.bsky.social"
+      },
+      "tags": [
+        "bluesky",
+        "israeli-press",
+        "english"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "iranintl:https://www.iranintl.com/en/202612198441",
+      "source": "Iran International",
+      "source_detail": "Opposition outlet, London",
+      "source_tier": 3,
+      "category": "iran-news",
+      "published_at": "2026-12-19T11:33:47Z",
+      "title": "Iran cuts working hours as winter strains gas supplies",
+      "url": "https://www.iranintl.com/en/202612198441",
+      "summary": "Iran announced reduced working hours for government offices on Saturday and warned of further school and office closures in the coming weeks, as the country grapples with energy shortages exacerbated by the war and the US naval blockade.",
+      "details": {},
+      "tags": [
+        "iran-domestic"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "telegram:defapress_ir/75082",
+      "source": "Regime channels",
+      "source_detail": "Defa Press — IRGC-affiliated defence press · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T11:17:37Z",
+      "title": "💢 سرلشکر عبداللهی: درصورت وقوع درگیری احتمالی دیگر جان نظامیان آمریکایی بیش از پیش به مخاطره می‌افتد 🔸 رئیس…",
+      "url": "https://t.me/defapress_ir/75082",
+      "summary": "💢 سرلشکر عبداللهی: درصورت وقوع درگیری احتمالی دیگر جان نظامیان آمریکایی بیش از پیش به مخاطره می‌افتد 🔸 رئیس ستادکل نیروهای مسلح و فرمانده قرارگاه مرکزی خاتم‌الانبیا: تجاوز جنایتکارانه آمریکا علیه ایران اسلامی، علاوه بر تحمیل تلفات انسانی به نیروهای نظامی فرسوده و خسته این کشور، ذخایر مهمات و تجهیزات حیاتی آن‌ها را نیز با چالش‌های جدی و آسیب‌های اساسی مواجه ساخته است. 🔸 جنگ تحمیلی علیه ایران اسلامی، امنیت متحدان و شرکای آمریکا را در مناطق شرق و غرب آسیا تضعیف کرده است. 🔸 هزینه‌های هنگفت نظامی بیش از یک تریلیون دلاری آمریکا، فشار اقتصادی شدیدی بر مردم آمریکا وارد کرده و موجب افزایش بی‌سابقه هزین",
+      "details": {
+        "channel_handle": "defapress_ir",
+        "channel_display": "Defa Press",
+        "language": "fa",
+        "post_id": "defapress_ir/75082"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "General Abdollahi: In case of another possible conflict, the lives of American military personnel will be at greater risk",
+      "summary_en": "General Abdollahi: In case of another possible conflict, the lives of American military personnel will be at greater risk Chairman of the Joint Chiefs of Staff and commander of Khatam al-Anbiya Central Command: America's criminal aggression against Islamic Iran, besides imposing human losses on the exhausted and weary military forces of that country, has also confronted their vital ammunition and equipment reserves with serious challenges and fundamental damages. The imposed war against Islamic Iran has weakened the security of America's allies and partners in the east and west of Asia. America's enormous military expenditures of more than one trillion dollars have imposed severe economic pressure on the American people and caused an unprecedented increase in the cost",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:defapress_ir/75081",
+      "source": "Regime channels",
+      "source_detail": "Defa Press — IRGC-affiliated defence press · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T10:47:51Z",
+      "title": "💢 توافق آمریکا و چین برای رقابت مرگبار/ بشر به لبه پرتگاه نزدیک می‌شود 🔸 به رغم روابط گرم واشنگتن و پکن و نیز…",
+      "url": "https://t.me/defapress_ir/75081",
+      "summary": "💢 توافق آمریکا و چین برای رقابت مرگبار/ بشر به لبه پرتگاه نزدیک می‌شود 🔸 به رغم روابط گرم واشنگتن و پکن و نیز قرار گرفتن شی جین‌پینگ در سمت چپ ترامپ در نشست‌های رسمی و عکس‌های یادگاری در «مار-ئه-لاگو»، تنش‌های پنهان بر سر سخت‌افزار‌های پیشرفته هوش مصنوعی همچنان پابرجاست. 🔸 «دونالد ترامپ» رئیس‌جمهور آمریکا، در پایان اجلاس سران گروه ۲۰ در میامی و پیش از صرف شام با «شی جین‌پینگ»، همتای چینی خود، اعلام کرد که آینده ایمنی هوش مصنوعی به اقدامات پکن وابسته است و واشنگتن تنها در صورتی حصار‌های نظارتی ایجاد می‌کند که چین نیز دست به اقدام مشابهی بزند. این موضع‌گیری در شرایطی مطرح شد که دو ابرقدرت اصلی ه",
+      "details": {
+        "channel_handle": "defapress_ir",
+        "channel_display": "Defa Press",
+        "language": "fa",
+        "post_id": "defapress_ir/75081"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "US-China agreement for deadly competition/humanity approaches the brink of the abyss",
+      "summary_en": "US-China agreement for deadly competition/humanity approaches the brink of the abyss. Despite warm relations between Washington and Beijing and Xi Jinping sitting to Trump's left at official meetings and commemorative photos at Mar-a-Lago, hidden tensions persist over advanced artificial intelligence hardware. US President Donald Trump, at the end of the G20 summit in Miami and before dining with his Chinese counterpart Xi Jinping, stated that the future of AI security depends on Beijing's actions and that Washington will only implement regulatory barriers if China takes similar measures. This positioning came as the two main superpowers continue to face challenges over advanced technology.",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:defapress_ir/75080",
+      "source": "Regime channels",
+      "source_detail": "Defa Press — IRGC-affiliated defence press · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T10:12:56Z",
+      "title": "💢 زینی‌وند: چرخ توسعه کشور در میانه جنگ متوقف نشده است 🔸 سخنگوی وزارت کشور با تأکید بر تداوم فعالیت‌های…",
+      "url": "https://t.me/defapress_ir/75080",
+      "summary": "💢 زینی‌وند: چرخ توسعه کشور در میانه جنگ متوقف نشده است 🔸 سخنگوی وزارت کشور با تأکید بر تداوم فعالیت‌های اجرایی کشور گفت: با وجود شرایط جنگی، هیچ‌یک از طرح‌های عمرانی و توسعه‌ای متوقف نشده و چرخ توسعه کشور همچنان در حرکت است. 🔸 استان‌ها همچنان طرح‌های سرمایه‌گذاری زیرساختی و برنامه‌های توسعه‌ای خود را با جدیت دنبال می‌کنند. ما در میانه جنگ هستیم، نه در شرایطی میان جنگ و صلح؛ با این حال، هیچ کاری در استان‌ها و کشور معطل نمانده است. 🔸 ناگزیریم هر راهی که وجود دارد در اوج مصرف انرژی اعمال کنیم تا بتوانیم گاز را به انتهای خط برسانیم و مردم در سرما بتوانند زمستان را عبور دهند. 🔸 مدیریت مرزها جزو اول",
+      "details": {
+        "channel_handle": "defapress_ir",
+        "channel_display": "Defa Press",
+        "language": "fa",
+        "post_id": "defapress_ir/75080"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Zeinivand: The wheel of the country's development has not stopped in the midst of war",
+      "summary_en": "Zeinivand: The wheel of the country's development has not stopped in the midst of war. The spokesman for the Interior Ministry, emphasising the continuation of the country's executive activities, said: despite war conditions, none of the construction and development projects have stopped and the wheel of the country's development continues to move. Provinces continue to pursue their infrastructure investment plans and development programmes with seriousness. We are in the midst of war, not in a situation between war and peace; nevertheless, nothing has been held up in the provinces and the country. We must implement every measure available at peak energy consumption so we can deliver gas to the end of the line and people can get through winter in the cold.",
+      "has_figures": false
+    },
+    {
+      "id": "iranintl:https://www.iranintl.com/en/202612198797",
+      "source": "Iran International",
+      "source_detail": "Opposition outlet, London",
+      "source_tier": 3,
+      "category": "iran-news",
+      "published_at": "2026-12-19T10:02:31Z",
+      "title": "Iran revisits protest, use-of-force laws ahead of crackdown anniversary",
+      "url": "https://www.iranintl.com/en/202612198797",
+      "summary": "Iran’s parliament is set to revisit legislation governing public assemblies and the use of weapons by armed forces personnel, weeks before the first anniversary of January’s deadly crackdown on nationwide protests.",
+      "details": {},
+      "tags": [
+        "iran-domestic"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "telegram:rahbar_ir/1586",
+      "source": "Regime channels",
+      "source_detail": "Khamenei’s office — Iran Supreme Leader · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-19T09:44:06Z",
+      "title": "📩 پیام تسلیت رهبر معظّم انقلاب در پی ارتحال حضرت آیة‌الله سیّدمحسن خرّازی 🗯 حضرت آیت‌الله سیّدمجتبی حسینی…",
+      "url": "https://t.me/rahbar_ir/1586",
+      "summary": "📩 پیام تسلیت رهبر معظّم انقلاب در پی ارتحال حضرت آیة‌الله سیّدمحسن خرّازی 🗯 حضرت آیت‌الله سیّدمجتبی حسینی خامنه‌ای رهبر معظّم انقلاب در پیامی رحلت فقیه و اصولیِ مبرّز، عالم متّقی و زاهد، حضرت آیت‌الله سیّدمحسن خرّازی رضوان‌الله تعالی‌علیه را تسلیت گفتند. متن پیام رهبر معظّم انقلاب به این شرح است: 📝 بسم الله الرّحمن الرّحیم 📖 انّا لله و انّا الیه راجعون ▪️ خبر ناگوار رحلت فقیه و اصولیِ مبرّز، عالم متّقی و زاهد، حضرت آیة‌الله سیّدمحسن خرّازی رضوان‌الله تعالی‌علیه دریافت گردید. این عالم بزرگوار سالیانی دراز را مجدّانه در تحقیق و تدریس و تحکیم مبانی سپری نمودند و در عین دارا بودن مرتبه‌ای والا از ",
+      "details": {
+        "channel_handle": "rahbar_enghelab_ir",
+        "channel_display": "Khamenei’s office",
+        "language": "fa",
+        "post_id": "rahbar_ir/1586"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Message of condolences from Supreme Leader following the passing of Ayatollah Seyyed Mohsen Khazaali",
+      "summary_en": "Message of condolences from Supreme Leader following the passing of Ayatollah Seyyed Mohsen Khazaali. Ayatollah Seyyed Mujtaba Hosseini Khamenei, Supreme Leader of the Revolution, in a message extended condolences on the death of the distinguished jurist and principlist scholar, the pious and ascetic scholar, Ayatollah Seyyed Mohsen Khazaali, may God's mercy be upon him. The text of the Supreme Leader's message reads: In the name of God, the Compassionate, the Merciful. We belong to God and to Him we shall return. The sad news of the passing of the distinguished jurist and principlist scholar, the pious and ascetic scholar, Ayatollah Seyyed Mohsen Khazaali, may God's mercy be upon him, has been received. This eminent scholar spent many years diligently in research, teaching and consolidating principles, and while possessing a high rank in knowledge...",
+      "has_figures": false
+    },
+    {
+      "id": "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n4z7pnwhr226",
+      "source": "Jerusalem Post",
+      "source_detail": "The Jerusalem Post · Bluesky",
+      "source_tier": 2,
+      "category": "jpost-bsky",
+      "published_at": "2026-12-19T09:40:44.913000Z",
+      "title": "The US Treasury Department on Friday lifted sanctions on six companies and nine tankers it had linked to a network accused of smuggling…",
+      "url": "https://www.jpost.com/middle-east/iran-news/article-918688",
+      "summary": "The US Treasury Department on Friday lifted sanctions on six companies and nine tankers it had linked to a network accused of smuggling Iranian oil disguised as Iraqi oil.\nwww.jpost.com/middle-east/...",
+      "details": {
+        "handle": "thejerusalempost.bsky.social"
+      },
+      "tags": [
+        "bluesky",
+        "israeli-press",
+        "english"
+      ],
+      "has_figures": false
+    }
+  ]
+}
