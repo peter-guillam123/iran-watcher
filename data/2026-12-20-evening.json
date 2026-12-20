@@ -1,0 +1,1556 @@
+{
+  "generated_at": "2026-12-20T18:42:26.877719Z",
+  "window_since": "2026-12-20T05:00:00Z",
+  "window_until": "2026-12-20T18:40:43.996097Z",
+  "edition": "evening",
+  "diagnostics": [
+    {
+      "source": "federal_register",
+      "fetched": 2,
+      "kept": 0,
+      "ok": true
+    },
+    {
+      "source": "uk_parliament",
+      "fetched": 0,
+      "kept": 0,
+      "ok": true
+    },
+    {
+      "source": "un_press",
+      "fetched": 0,
+      "kept": 0,
+      "ok": true
+    },
+    {
+      "source": "iaea",
+      "fetched": 1,
+      "kept": 0,
+      "ok": true
+    },
+    {
+      "source": "state_dept",
+      "fetched": 1,
+      "kept": 0,
+      "ok": true
+    },
+    {
+      "source": "gov_uk",
+      "fetched": 0,
+      "kept": 0,
+      "ok": true
+    },
+    {
+      "source": "iran_international",
+      "fetched": 3,
+      "kept": 3,
+      "ok": true
+    },
+    {
+      "source": "telegram",
+      "fetched": 33,
+      "kept": 33,
+      "ok": true
+    },
+    {
+      "source": "x_via_rssapp",
+      "fetched": 9,
+      "kept": 6,
+      "ok": true
+    },
+    {
+      "source": "bluesky",
+      "fetched": 85,
+      "kept": 20,
+      "ok": true
+    },
+    {
+      "source": "reliefweb",
+      "fetched": 0,
+      "kept": 0,
+      "ok": true
+    }
+  ],
+  "day_shape": "62 items: IRGC Navy claims two tankers struck mines in the Strait of Hormuz, a Tehran car bombing killed a technology/nuclear specialist, Houthi strikes claimed on Saudi targets, Khamenei amplifies 'Storm on the way' messaging, nationwide energy shutdown ordered for Tuesday.",
+  "threads": [
+    {
+      "label": "Strait of Hormuz tanker explosions",
+      "summary": "IRGC Navy public relations said two tankers struck naval mines and exploded in unauthorised routes west of the Strait of Hormuz and north of Qeshm Island. Defa Press cited an OSINT account claiming the vessels were Emirati tankers involved in ship-to-ship transfers off Basra linked to CENTCOM oil operations.",
+      "event_ids": [
+        "telegram:defapress_ir/75193",
+        "telegram:iribnews/379096",
+        "telegram:iribnews/379095",
+        "telegram:defapress_ir/75190",
+        "telegram:iribnews/379093",
+        "telegram:defapress_ir/75189"
+      ],
+      "tier4_present": true
+    },
+    {
+      "label": "Khamenei 'Storm on the way' messaging",
+      "summary": "Khamenei's office and IRIB repeatedly amplified a Supreme Leader video declaring that the Persian Gulf and Strait of Hormuz had 'refuted the myth of America's invincibility.' A separate Khamenei channel post invoked Sunni anti-colonial figures Izz al-Din al-Qassam and Omar Mukhtar.",
+      "event_ids": [
+        "telegram:rahbar_ir/1591",
+        "telegram:iribnews/379097",
+        "telegram:defapress_ir/75194",
+        "telegram:rahbar_ir/1590"
+      ],
+      "tier4_present": true
+    },
+    {
+      "label": "Tehran car bombing kills tech specialist",
+      "summary": "A pickup truck exploded around 8:30am in Safadasht west of Tehran, killing a technology company manager and his driver, with Tasnim describing it as an assassination with 'security-related motive.' Al Arabiya reported one of the dead was a senior expert at a company involved in nuclear technology; the Malard governor said the cause remained under investigation.",
+      "event_ids": [
+        "iranintl:https://www.iranintl.com/en/202612206529",
+        "x_via_rssapp:9338b40354a80c2cb4b0c81f1f0859ff",
+        "x_via_rssapp:a23cd098acd8ba9028bd1160fcb322f6",
+        "telegram:defapress_ir/75187"
+      ],
+      "tier4_present": true
+    },
+    {
+      "label": "Iran energy crisis and shutdown",
+      "summary": "The cabinet ordered a nationwide closure of government offices on Tuesday 1 Dey to conserve energy, with schools suspending even online classes as electricity shortages deepen. Parliament separately approved US-sanctioned Hamid Bovard as oil minister with 246 votes amid what Iran International described as a US naval blockade on exports.",
+      "event_ids": [
+        "iranintl:https://www.iranintl.com/en/202612206043",
+        "telegram:iribnews/379099",
+        "telegram:iribnews/379102",
+        "telegram:iribnews/379087",
+        "telegram:defapress_ir/75186",
+        "iranintl:https://www.iranintl.com/en/202612205635"
+      ],
+      "tier4_present": true
+    },
+    {
+      "label": "Houthi strikes claimed on Saudi targets",
+      "summary": "A Houthi drone struck Khazeen Gas Co in Jeddah according to the Saudi-led coalition. Houthi spokesman Yahya Saree claimed three operations targeting Saudi Arabia's national gas and petrochemical company, Jeddah and Jizan ports, and pump station 5 on the east-west oil pipeline in Riyadh.",
+      "event_ids": [
+        "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n53o34dun52y",
+        "telegram:iribnews/379106"
+      ],
+      "tier4_present": true
+    },
+    {
+      "label": "Lebanon Hezbollah rally gunfire",
+      "summary": "Gunfire near a mass anti-government Hezbollah rally in Beirut killed one person and wounded three as the demonstration wrapped up, after Hezbollah chief Naim Qassem called for the expulsion of US ambassador Michael Issa. IRIB's Beirut correspondent reported gunfire from two directions and said some sources reported three deaths.",
+      "event_ids": [
+        "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n54a3o7lnp23",
+        "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n547kxxw7r2q",
+        "telegram:iribnews/379090",
+        "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n53yhwdrf32y",
+        "telegram:defapress_ir/75188"
+      ],
+      "tier4_present": true
+    },
+    {
+      "label": "Israel Gaza and West Bank operations",
+      "summary": "The IDF said two armed Palestinians were killed overnight after approaching the Yellow Line in southern Gaza, and presented mapping of 60km of Hamas tunnels in Rafah to challenge war-crimes allegations. Defence Minister Avigdor Liberman demanded 'deep reforms' to Palestinian Authority security forces, and Israel neared a deal with Egypt and the Board of Peace to admit Egyptian workers into Gaza.",
+      "event_ids": [
+        "x_via_rssapp:d560f34868319c38f95330646fff6737",
+        "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n542d7voow2x",
+        "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n54j7pmez32x",
+        "x_via_rssapp:32e9bbccf650a17ddde7453491015d03",
+        "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n54gljj3jt2r",
+        "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n547pzmrex23"
+      ],
+      "tier4_present": false
+    }
+  ],
+  "events": [
+    {
+      "id": "telegram:defapress_ir/75205",
+      "source": "Regime channels",
+      "source_detail": "Defa Press — IRGC-affiliated defence press · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-20T18:37:24Z",
+      "title": "💢 ابوالقاسمی: لزوم فرهنگ سازی برای فرزندآوری/ جمعیت کشور به مرز خطرناک رسیده است 🔸 «حسن ابوالقاسمی» رئیس…",
+      "url": "https://t.me/defapress_ir/75205",
+      "summary": "💢 ابوالقاسمی: لزوم فرهنگ سازی برای فرزندآوری/ جمعیت کشور به مرز خطرناک رسیده است 🔸 «حسن ابوالقاسمی» رئیس دانشگاه علوم پزشکی بقیةالله (عج) سپاه پاسداران انقلاب اسلامی در مراسم روز جوانی جمعیت که با هدف تکریم خانواده‌های پرجمعیت و ترویج فرهنگ فرزندآوری، شامگاه امروز (یکشنبه) در تالار هویزه  برگزار شد، با بیان اینکه یکی از دغدغه‌های مهم ما جمعیت است، اظهار داشت: حتماً می‌دانید وضعیت کشور ما از نظر جمعیت به مرز خطرناکی رسیده و ما شما را امروز به عنوان الگو اینجا جمع کرده‌ایم تا ان‌شاءالله صدا و سیما این الگو را در جامعه ترویج کند. 🔸 علت‌های متعددی مطرح می‌شود، اما مهم‌ترین علت، ترس از مسئولیت و مس",
+      "details": {
+        "channel_handle": "defapress_ir",
+        "channel_display": "Defa Press",
+        "language": "fa",
+        "post_id": "defapress_ir/75205"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Aboulghasemi: Need for culture-building around childbearing / country's population has reached a dangerous threshold",
+      "summary_en": "Aboulghasemi: Need for culture-building around childbearing / country's population has reached a dangerous threshold. Hassan Aboulghasemi, rector of Baghiatallah University of Medical Sciences of the Islamic Revolutionary Guards Corps, at the ceremony marking Population Youth Day, held this evening (Sunday) at Hoveyzeh Hall with the aim of honouring large families and promoting the culture of childbearing, stated that one of our major concerns is population. He said: You surely know that our country's population situation has reached a dangerous threshold and we have gathered you here today as role models so that, God willing, state television and radio will promote this model in society. Multiple reasons are cited, but the most important cause is fear of responsibility and...",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/379107",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-20T18:33:53Z",
+      "title": "🎦 #تهران_خبر | مهمترین اخبار ۲۹ آذر استان تهران 🔹 ناکامی سارق با هوشیاری مالک 🔹 جاسازیِ مواد مخدر در جعبه‌های…",
+      "url": "https://t.me/iribnews/379107",
+      "summary": "🎦 #تهران_خبر | مهمترین اخبار ۲۹ آذر استان تهران 🔹 ناکامی سارق با هوشیاری مالک 🔹 جاسازیِ مواد مخدر در جعبه‌های شیرینی 🔹 ترفند جدید کلاهبرداران و هشدار پلیس فتا 🔹 ششمین روز از اختلال سامانه‌های شهرداری 🔹 و ... @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/379107"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Tehran News | Most important news of 29 Azar in Tehran province. Thief foiled by owner's vigilance. Narcotics hidden in sweet boxes. New fraud trick and cybercrime police warning. Sixth day of municipality system disruption. And...",
+      "summary_en": "Tehran News | Most important news of 29 Azar in Tehran province. Thief foiled by owner's vigilance. Narcotics hidden in sweet boxes. New fraud trick and cybercrime police warning. Sixth day of municipality system disruption. And...",
+      "has_figures": false
+    },
+    {
+      "id": "iranintl:https://www.iranintl.com/en/202612206043",
+      "source": "Iran International",
+      "source_detail": "Opposition outlet, London",
+      "source_tier": 3,
+      "category": "iran-news",
+      "published_at": "2026-12-20T18:26:00Z",
+      "title": "Iran orders another nationwide shutdown as energy shortages deepen",
+      "url": "https://www.iranintl.com/en/202612206043",
+      "summary": "Iran has ordered another nationwide shutdown for Tuesday to conserve energy, closing government offices and suspending even online classes as worsening electricity shortages force authorities in some provinces to schedule lessons around rolling blackouts.",
+      "details": {},
+      "tags": [
+        "iran-domestic"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/379106",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-20T18:25:47Z",
+      "title": "یحیی سریع: سه عملیات نظامی علیه تأسیسات و بنادر عربستان انجام دادیم 🔹 سخنگوی نیروهای مسلح یمن: در عملیات…",
+      "url": "https://t.me/iribnews/379106",
+      "summary": "یحیی سریع: سه عملیات نظامی علیه تأسیسات و بنادر عربستان انجام دادیم 🔹 سخنگوی نیروهای مسلح یمن: در عملیات نخست، شرکت گاز و صنایع ملی و بندر جده هدف قرار گرفتند. 🔹 در عملیات دوم، بندر جیزان هدف قرار گرفت. 🔹 در عملیات سوم نیز ایستگاه پمپاژ شماره ۵ در خط انتقال نفت شرق به غرب، در ریاض، پایتخت عربستان، هدف قرار گرفت و این عملیات نیز با موفقیت به هدف خود دست یافت. @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/379106"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Yahya Saree: We have carried out three military operations against Saudi Arabian facilities and ports. Spokesman for Yemeni armed forces: In the first operation, the national gas and petrochemical company and the port of Jeddah were targeted.",
+      "summary_en": "Yahya Saree: We have carried out three military operations against Saudi Arabian facilities and ports. Spokesman for Yemeni armed forces: In the first operation, the national gas and petrochemical company and the port of Jeddah were targeted. In the second operation, the port of Jizan was targeted. In the third operation, pump station number 5 on the east-west oil pipeline in Riyadh, the capital of Saudi Arabia, was targeted and this operation too achieved its objective successfully.",
+      "has_figures": false
+    },
+    {
+      "id": "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n54ng6uas72y",
+      "source": "Jerusalem Post",
+      "source_detail": "The Jerusalem Post · Bluesky",
+      "source_tier": 2,
+      "category": "jpost-bsky",
+      "published_at": "2026-12-20T18:23:58.663000Z",
+      "title": "Iran launched multiple drones toward Israel on the day Prime Minister Gadi Eisenkot's government was sworn in, Otzma Yehudit chairman and…",
+      "url": "https://www.jpost.com/israel-news/defense-news/article-918810",
+      "summary": "Iran launched multiple drones toward Israel on the day Prime Minister Gadi Eisenkot's government was sworn in, Otzma Yehudit chairman and former national security minister Itamar Ben-Gvir claimed in an interview with Shimon Riklin on Channel 14 on Sunday evening.\n\nwww.jpost.com/israel-news/...",
+      "details": {
+        "handle": "thejerusalempost.bsky.social"
+      },
+      "tags": [
+        "bluesky",
+        "israeli-press",
+        "english"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/379105",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-20T18:23:31Z",
+      "title": "🎦 دنیا فقط یک چیز رو مشاهده میکنه، ایستادگی جبهه مقاومت و شکاف و آشفتگی در آمریکا 🔹 مقدمه تحلیلی خبر ۲۱ 🔹…",
+      "url": "https://t.me/iribnews/379105",
+      "summary": "🎦 دنیا فقط یک چیز رو مشاهده میکنه، ایستادگی جبهه مقاومت و شکاف و آشفتگی در آمریکا 🔹 مقدمه تحلیلی خبر ۲۱ 🔹 نویسنده: زهرا پاکروان 🌐 iribnews.ir 🆔 @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/379105"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "The world sees only one thing: the steadfastness of the axis of resistance and the divisions and turmoil in America. Analytical preface to News 21.",
+      "summary_en": "The world sees only one thing: the steadfastness of the axis of resistance and the divisions and turmoil in America. Analytical preface to News 21. Author: Zahra Pakravan.",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:defapress_ir/75195",
+      "source": "Regime channels",
+      "source_detail": "Defa Press — IRGC-affiliated defence press · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-20T18:17:57Z",
+      "title": "📸 گزارش تصویری/ جشن مغز بادوم dnws.ir/003iqX @Defapress_ir",
+      "url": "https://t.me/defapress_ir/75195",
+      "summary": "📸 گزارش تصویری/ جشن مغز بادوم dnws.ir/003iqX @Defapress_ir",
+      "details": {
+        "channel_handle": "defapress_ir",
+        "channel_display": "Defa Press",
+        "language": "fa",
+        "post_id": "defapress_ir/75195"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Photo report / Almond Festival",
+      "summary_en": "Photo report / Almond Festival",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:defapress_ir/75194",
+      "source": "Regime channels",
+      "source_detail": "Defa Press — IRGC-affiliated defence press · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-20T18:16:56Z",
+      "title": "🎥 طوفان در راه! 🔸 رهبر انقلاب: اینک صحنه خلیج‌ فارس خصوصاً تنگه هرمز، بطلان افسانه شکست‌ناپذیری آمریکا را رقم…",
+      "url": "https://t.me/defapress_ir/75194",
+      "summary": "🎥 طوفان در راه! 🔸 رهبر انقلاب: اینک صحنه خلیج‌ فارس خصوصاً تنگه هرمز، بطلان افسانه شکست‌ناپذیری آمریکا را رقم زده است. @Defapress_ir",
+      "details": {
+        "channel_handle": "defapress_ir",
+        "channel_display": "Defa Press",
+        "language": "fa",
+        "post_id": "defapress_ir/75194"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Storm on the way! Leader of the Revolution: The scene of the Persian Gulf, particularly the Strait of Hormuz, has refuted the myth of America's invincibility.",
+      "summary_en": "Storm on the way! Leader of the Revolution: The scene of the Persian Gulf, particularly the Strait of Hormuz, has refuted the myth of America's invincibility.",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/379104",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-20T17:58:32Z",
+      "title": "🎦 قالیباف: ایران قوی به دست دختران و پسران جوان ماست 🔹 رئیس مجلس در روز پسر و میلاد امام جواد (ع)، میزبان…",
+      "url": "https://t.me/iribnews/379104",
+      "summary": "🎦 قالیباف: ایران قوی به دست دختران و پسران جوان ماست 🔹 رئیس مجلس در روز پسر و میلاد امام جواد (ع)، میزبان پسران شهدای جنگ ۴۰ روزه و پسران مدال‌آور مسابقات ورزشی و علمی جهان بود. @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/379104"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Qalibaf: Strong Iran is in the hands of young daughters and sons. Speaker of Parliament hosted the sons of martyrs of the 40-day war and medal-winning sons in sports and scientific competitions worldwide on the day of the boy and birthday of Imam Jawad (AS).",
+      "summary_en": "Qalibaf: Strong Iran is in the hands of young daughters and sons. Speaker of Parliament hosted the sons of martyrs of the 40-day war and medal-winning sons in sports and scientific competitions worldwide on the day of the boy and birthday of Imam Jawad (AS).",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/379103",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-20T17:51:55Z",
+      "title": "🎦 فارسی را پاس بداریم؛ نه «سرچ» نه «پروتکل» @iribnews",
+      "url": "https://t.me/iribnews/379103",
+      "summary": "🎦 فارسی را پاس بداریم؛ نه «سرچ» نه «پروتکل» @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/379103"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Let us preserve Persian; not 'search' nor 'protocol'",
+      "summary_en": "Let us preserve Persian; not 'search' nor 'protocol'",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/379102",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-20T17:42:12Z",
+      "title": "سه‌شنبه آموزش مجازی مدارس هم تعطیل است 🔹 سخنگوی آموزش‌وپرورش: سه‌شنبه اول دی‌ماه مدارس تعطیل‌اند و فعالیت…",
+      "url": "https://t.me/iribnews/379102",
+      "summary": "سه‌شنبه آموزش مجازی مدارس هم تعطیل است 🔹 سخنگوی آموزش‌وپرورش: سه‌شنبه اول دی‌ماه مدارس تعطیل‌اند و فعالیت مجازی هم نخواهند داشت.  @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/379102"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Tuesday online education in schools is also closed. Education spokesperson: Tuesday, the first of Dey month, schools are closed and there will be no online activity.",
+      "summary_en": "Tuesday online education in schools is also closed. Education spokesperson: Tuesday, the first of Dey month, schools are closed and there will be no online activity.",
+      "has_figures": false
+    },
+    {
+      "id": "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n54kthjz7b27",
+      "source": "Jerusalem Post",
+      "source_detail": "The Jerusalem Post · Bluesky",
+      "source_tier": 2,
+      "category": "jpost-bsky",
+      "published_at": "2026-12-20T17:37:42.743000Z",
+      "title": "A new Institute for National Security Studies (INSS) think tank report says that for Israel to beat the Iranian ballistic missile threat…",
+      "url": "https://www.jpost.com/israel-news/defense-news/article-918805",
+      "summary": "A new Institute for National Security Studies (INSS) think tank report says that for Israel to beat the Iranian ballistic missile threat long-term, it will need the European Union’s help.\nwww.jpost.com/israel-news/...",
+      "details": {
+        "handle": "thejerusalempost.bsky.social"
+      },
+      "tags": [
+        "bluesky",
+        "israeli-press",
+        "english"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/379101",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-20T17:36:58Z",
+      "title": "🎦 گرمای اتحاد مردم بر سرمای هوا هم غلبه کرد @iribnews",
+      "url": "https://t.me/iribnews/379101",
+      "summary": "🎦 گرمای اتحاد مردم بر سرمای هوا هم غلبه کرد @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/379101"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "The warmth of people's unity overcame the cold of the weather",
+      "summary_en": "The warmth of people's unity overcame the cold of the weather",
+      "has_figures": false
+    },
+    {
+      "id": "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n54kfv6myb24",
+      "source": "Jerusalem Post",
+      "source_detail": "The Jerusalem Post · Bluesky",
+      "source_tier": 2,
+      "category": "jpost-bsky",
+      "published_at": "2026-12-20T17:30:07.201000Z",
+      "title": "Opinion: Tehran chooses its battlegrounds not by distance but by the weakness it reads in its adversaries, and it has read enough in Europe…",
+      "url": "https://www.jpost.com/opinion/article-918393",
+      "summary": "Opinion: Tehran chooses its battlegrounds not by distance but by the weakness it reads in its adversaries, and it has read enough in Europe to have made it the second front of this war.\n\nwww.jpost.com/opinion/arti...",
+      "details": {
+        "handle": "thejerusalempost.bsky.social"
+      },
+      "tags": [
+        "bluesky",
+        "israeli-press",
+        "english"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "telegram:defapress_ir/75193",
+      "source": "Regime channels",
+      "source_detail": "Defa Press — IRGC-affiliated defence press · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-20T17:27:01Z",
+      "title": "💢 انفجار دو نفتکش متخلف در غرب تنگه هرمز و شمال جزیره غنم؛ هشدارهای دریایی تشریفاتی نیستند 🔸 روابط عمومی…",
+      "url": "https://t.me/defapress_ir/75193",
+      "summary": "💢 انفجار دو نفتکش متخلف در غرب تنگه هرمز و شمال جزیره غنم؛ هشدارهای دریایی تشریفاتی نیستند 🔸 روابط عمومی نیروی دریایی سپاه پاسداران انقلاب اسلامی: عصر امروز، دو فروند نفتکش متخلف هنگام عبور از مسیرهای غیرمجاز تنگه هرمز، بر اثر برخورد با مین‌های دریایی دچار انفجار و آتش‌سوزی شدید شدند. یکی از این نفتکش‌ها در شمال جزیره غنم و دیگری در محدوده غربی تنگه هرمز گرفتار انفجار شد. 🔸 نیروی دریایی سپاه قاطعانه اعلام می‌کند: مقررات تردد دریایی بارها از طریق اطلاعیه‌های رسمی و ایستگاه‌های رادیویی به شناورها ابلاغ شده است. مالکان و فرماندهان کشتی‌ها مسئول رعایت این مقررات‌اند و هرگونه سرپیچی از آن، با برخور",
+      "details": {
+        "channel_handle": "defapress_ir",
+        "channel_display": "Defa Press",
+        "language": "fa",
+        "post_id": "defapress_ir/75193"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Explosion of two violating tankers west of the Strait of Hormuz and north of Qeshm Island; maritime warnings are not ceremonial. Public relations of the Islamic Revolutionary Guards Corps Navy: This afternoon, two violating tankers caught fire and exploded severely after striking naval mines while passing through unauthorised routes in the Strait of Hormuz. One of these tankers exploded north of Qeshm Island and the other in the western perimeter of the Strait of Hormuz.",
+      "summary_en": "Explosion of two violating tankers west of the Strait of Hormuz and north of Qeshm Island; maritime warnings are not ceremonial. Public relations of the Islamic Revolutionary Guards Corps Navy: This afternoon, two violating tankers caught fire and exploded severely after striking naval mines while passing through unauthorised routes in the Strait of Hormuz. One of these tankers exploded north of Qeshm Island and the other in the western perimeter of the Strait of Hormuz. The Navy of the Sepah declares unequivocally: maritime traffic regulations have been repeatedly communicated to vessels through official notices and radio stations. Ship owners and commanders are responsible for complying with these regulations and any violation of them will be met with...",
+      "has_figures": false
+    },
+    {
+      "id": "x_via_rssapp:32e9bbccf650a17ddde7453491015d03",
+      "source": "Manni Fabian",
+      "source_detail": "Times of Israel · military correspondent · X (via rss.app)",
+      "source_tier": 2,
+      "category": "manniefabian-x",
+      "published_at": "2026-12-20T17:27:00Z",
+      "title": "Defense Minister Avigdor Liberman says he is demanding \"deep reforms\" to the Palestinian Authority's security forces to ensure they cannot threaten Israel. Liberman's office, in a statement, says the defense minister met today with the head of the Coordinator of Government Activities in the Territories, Maj. Gen. Yoram Halevi, to discuss \"the unit's activities in the West Bank, the Gaza Strip, Syria, and Lebanon.\" \"During the meeting, the defense minister emphasized the importance of advancing change and deep reforms in the Palestinian Authority to ensure that no military force threatening the State of Israel exists there,\" the statement reads. Liberman says he instructed COGAT to formulate",
+      "url": "https://x.com/manniefabian/status/2134702225624576375",
+      "summary": "Defense Minister Avigdor Liberman says he is demanding \"deep reforms\" to the Palestinian Authority's security forces to ensure they cannot threaten Israel.\n\nLiberman's office, in a statement, says the defense minister met today with the head of the Coordinator of Government Activities in the Territories, Maj. Gen. Yoram Halevi, to discuss \"the unit's activities in the West Bank, the Gaza Strip, Syria, and Lebanon.\"\n\n\"During the meeting, the defense minister emphasized the importance of advancing change and deep reforms in the Palestinian Authority to ensure that no military force threatening t",
+      "details": {
+        "handle": "@manniefabian"
+      },
+      "tags": [
+        "x-twitter",
+        "journalist"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/379100",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-20T17:26:18Z",
+      "title": "پزشکیان و علی‌اف تلفنی گفتگو کردند 🔹 در این گفتگو با اشاره به پیوندهای تاریخی، حسن همجواری و منافع مشترک…",
+      "url": "https://t.me/iribnews/379100",
+      "summary": "پزشکیان و علی‌اف تلفنی گفتگو کردند 🔹 در این گفتگو با اشاره به پیوندهای تاریخی، حسن همجواری و منافع مشترک ایران و جمهوری آذربایجان، بر ضرورت هوشیاری و مراقبت در برابر تحرکات و اقدامات تفرقه‌افکنانه‌ای که با هدف خدشه‌دار کردن روابط دوستانه میان دو کشور و تضعیف ثبات و آرامش در مناسبات کشورهای همسایه منطقه صورت می‌گیرد، تأکید شد. 🔹 دکتر پزشکیان و الهام علی‌اف همچنین آخرین وضعیت همکاری‌های دوجانبه در بخش‌های مختلف را مورد بررسی قرار دادند و با اشاره به پیشرفت طرح‌ها و پروژه‌های مشترک، بویژه طرح‌های آماده بهره‌برداری، بر هماهنگی و برنامه‌ریزی مشترک برای حضور در مراسم افتتاح و بهره‌برداری از پروژه‌ها",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/379100"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Pezeshkian and Aliyev had a telephone conversation. In this conversation, with reference to the historical ties, good neighbourliness and mutual interests of Iran and the Republic of Azerbaijan, the need for vigilance and watchfulness against divisive activities and measures aimed at undermining friendly relations between the two countries and weakening stability and peace in neighbouring countries' relations in the region was emphasised.",
+      "summary_en": "Pezeshkian and Aliyev had a telephone conversation. In this conversation, with reference to the historical ties, good neighbourliness and mutual interests of Iran and the Republic of Azerbaijan, the need for vigilance and watchfulness against divisive activities and measures aimed at undermining friendly relations between the two countries and weakening stability and peace in neighbouring countries' relations in the region was emphasised. Dr Pezeshkian and Ilham Aliyev also reviewed the latest status of bilateral cooperation in various sectors and, with reference to the progress of joint plans and projects, particularly projects ready for implementation, emphasised coordination and joint planning for participation in the opening and inauguration ceremony of projects",
+      "has_figures": false
+    },
+    {
+      "id": "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n54jyvbwyg2q",
+      "source": "Jerusalem Post",
+      "source_detail": "The Jerusalem Post · Bluesky",
+      "source_tier": 2,
+      "category": "jpost-bsky",
+      "published_at": "2026-12-20T17:22:51.312000Z",
+      "title": "Opinion: Israel repeatedly destroys capabilities that Iran rebuilds. How often can it do so before disruptions to global energy markets and…",
+      "url": "https://www.jpost.com/opinion/article-918529",
+      "summary": "Opinion: Israel repeatedly destroys capabilities that Iran rebuilds. How often can it do so before disruptions to global energy markets and shipping erode international support?\n\nwww.jpost.com/opinion/arti...",
+      "details": {
+        "handle": "thejerusalempost.bsky.social"
+      },
+      "tags": [
+        "bluesky",
+        "israeli-press",
+        "english"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/379099",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-20T17:22:23Z",
+      "title": "🔺 با تصویب هیئت وزیران و به‌منظور صرفه‌جویی در مصرف انرژی، سه‌شنبه اول دیماه، تمامی ادارات و مراکز دولتی کشور…",
+      "url": "https://t.me/iribnews/379099",
+      "summary": "🔺 با تصویب هیئت وزیران و به‌منظور صرفه‌جویی در مصرف انرژی، سه‌شنبه اول دیماه، تمامی ادارات و مراکز دولتی کشور تعطیل خواهند بود. 🔹 شعب کشیک بانک‌ها، مراکز خدمات‌رسانی و انتظامی به فعالیت خود ادامه می‌دهند و آموزش نیز به‌صورت مجازی با دو ساعت تاخیر برقرار خواهد…",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/379099"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "With the approval of the cabinet of ministers and in order to conserve energy consumption, Tuesday, the first of Dey month, all government offices and centres across the country will be closed.",
+      "summary_en": "With the approval of the cabinet of ministers and in order to conserve energy consumption, Tuesday, the first of Dey month, all government centres and offices across the country will be closed. Duty branches of banks, service centres and security centres will continue their activities and education will be held virtually with a two-hour delay...",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/379098",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-20T17:18:07Z",
+      "title": "🎦 تهران یک روز مانده به شب یلدا @iribnews",
+      "url": "https://t.me/iribnews/379098",
+      "summary": "🎦 تهران یک روز مانده به شب یلدا @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/379098"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Tehran one day before Yalda night",
+      "summary_en": "Tehran one day before Yalda night",
+      "has_figures": false
+    },
+    {
+      "id": "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n54j7pmez32x",
+      "source": "Jerusalem Post",
+      "source_detail": "The Jerusalem Post · Bluesky",
+      "source_tier": 2,
+      "category": "jpost-bsky",
+      "published_at": "2026-12-20T17:08:46.561000Z",
+      "title": "The IDF on Sunday presented a full and detailed mapping of Hamas’s 60 kilometers of tunnels in Rafah, deep in southern Gaza, to challenge…",
+      "url": "https://jpost.com/israel-news/defense-news/article-918802",
+      "summary": "The IDF on Sunday presented a full and detailed mapping of Hamas’s 60 kilometers of tunnels in Rafah, deep in southern Gaza, to challenge allegations of Israeli war crimes.\njpost.com/israel-news/defense-news/article-918802",
+      "details": {
+        "handle": "thejerusalempost.bsky.social"
+      },
+      "tags": [
+        "bluesky",
+        "israeli-press",
+        "english"
+      ],
+      "has_figures": true,
+      "figures_examples": [
+        "60 kilometers"
+      ]
+    },
+    {
+      "id": "telegram:defapress_ir/75192",
+      "source": "Regime channels",
+      "source_detail": "Defa Press — IRGC-affiliated defence press · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-20T17:05:14Z",
+      "title": "💢 مخبر: شکست ترامپ در ماجرای وتو نشان داد جمهوری خواهان تندرو نیز دیگر پشت او نمی ایستند 🔸 دکتر محمد مخبر،…",
+      "url": "https://t.me/defapress_ir/75192",
+      "summary": "💢 مخبر: شکست ترامپ در ماجرای وتو نشان داد جمهوری خواهان تندرو نیز دیگر پشت او نمی ایستند 🔸 دکتر محمد مخبر، مشاور و دستیار مقام معظم رهبری پس از رسوایی رئیس‌جمهور جنایتکار آمریکا و ضربهٔ هم‌حزبی‌هایش در موضوع رد وتو، در صفحهٔ شخصی خود نوشت: 🔸 ترامپ با وتوی مصوبه کنگره کوشید مانع انتشار اسناد اپستین شود؛ اما سنا با رأی قاطع ۹۸ به ۱، وتوی او را شکست و راه پیگیری قضایی را گشود. این رأی نشان داد حتی جمهوری خواهان تندرو هم پشت او نایستادند.قاتل کودکان میناب رو به پایان است و آینده قطعاً برایش سرشار از تاریکی های خود ساخته. dnws.ir/003iqS @Defapress_ir",
+      "details": {
+        "channel_handle": "defapress_ir",
+        "channel_display": "Defa Press",
+        "language": "fa",
+        "post_id": "defapress_ir/75192"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Mokhber: Trump's defeat in the veto matter showed that hardline Republicans no longer stand behind him. Dr Mohammad Mokhber, adviser and aide to the Supreme Leader, following the scandal of the American criminal president and the blow from his party colleagues on the veto issue, wrote on his personal page:",
+      "summary_en": "Mokhber: Trump's defeat in the veto matter showed that hardline Republicans no longer stand behind him. Dr Mohammad Mokhber, adviser and aide to the Supreme Leader, following the scandal of the American criminal president and the blow from his party colleagues on the veto issue, wrote on his personal page: Trump tried to prevent the disclosure of Epstein documents by vetoing Congress's resolution; but the Senate with a decisive vote of 98 to 1 overturned his veto and opened the way for legal proceedings. This vote showed that even hardline Republicans did not stand behind him. The killer of Minaab's children is nearing the end and his future is certainly full of self-made darkness.",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/379097",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-20T17:04:25Z",
+      "title": "🎦 طوفان در راه! 🔹 رهبر انقلاب: اینک صحنه خلیج‌ فارس خصوصاً تنگه هرمز، بطلان افسانه شکست‌ناپذیری آمریکا را رقم…",
+      "url": "https://t.me/iribnews/379097",
+      "summary": "🎦 طوفان در راه! 🔹 رهبر انقلاب: اینک صحنه خلیج‌ فارس خصوصاً تنگه هرمز، بطلان افسانه شکست‌ناپذیری آمریکا را رقم زده است. @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/379097"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Storm on the way! Leader of the Revolution: The scene of the Persian Gulf, particularly the Strait of Hormuz, has refuted the myth of America's invincibility.",
+      "summary_en": "Storm on the way! Leader of the Revolution: The scene of the Persian Gulf, particularly the Strait of Hormuz, has refuted the myth of America's invincibility.",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/379096",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-20T17:00:10Z",
+      "title": "انفجار دو نفتکش متخلف در غرب تنگه هرمز و شمال جزیره غنم؛ هشدارهای دریایی تشریفاتی نیستند 🔹 روابط عمومی نیروی…",
+      "url": "https://t.me/iribnews/379096",
+      "summary": "انفجار دو نفتکش متخلف در غرب تنگه هرمز و شمال جزیره غنم؛ هشدارهای دریایی تشریفاتی نیستند 🔹 روابط عمومی نیروی دریایی سپاه پاسداران انقلاب اسلامی: عصر امروز، دو فروند نفتکش متخلف هنگام عبور از مسیرهای غیرمجاز تنگه هرمز، بر اثر برخورد با مین‌های دریایی دچار…",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/379096"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Explosion of two violating tankers west of the Strait of Hormuz and north of Qeshm Island; maritime warnings are not ceremonial. Public relations of the Islamic Revolutionary Guards Corps Navy:",
+      "summary_en": "Explosion of two violating tankers west of the Strait of Hormuz and north of Qeshm Island; maritime warnings are not ceremonial. Public relations of the Islamic Revolutionary Guards Corps Navy: This afternoon, two violating tankers caught fire and exploded severely as a result of striking naval mines while passing through unauthorised routes in the Strait of Hormuz. One of these tankers exploded north of Qeshm Island and the other in the western perimeter of the Strait of Hormuz...",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:rahbar_ir/1591",
+      "source": "Regime channels",
+      "source_detail": "Khamenei’s office — Iran Supreme Leader · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-20T17:00:01Z",
+      "title": "🎞 طوفان در راه! ✏️ اینک صحنۀ خلیج‌ فارس خصوصاً تنگۀ هرمز، بطلان افسانۀ شکست‌ناپذیری امریکا را رقم زده است. ✍…",
+      "url": "https://t.me/rahbar_ir/1591",
+      "summary": "🎞 طوفان در راه! ✏️ اینک صحنۀ خلیج‌ فارس خصوصاً تنگۀ هرمز، بطلان افسانۀ شکست‌ناپذیری امریکا را رقم زده است. ✍ رهبر معظّم انقلاب | ۱۳/آبان/۱۴۰۵ ▪️ #نماهنگ 💻 @Rahbar_ir",
+      "details": {
+        "channel_handle": "rahbar_enghelab_ir",
+        "channel_display": "Khamenei’s office",
+        "language": "fa",
+        "post_id": "rahbar_ir/1591"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Storm on the way! Now the scene of the Persian Gulf, particularly the Strait of Hormuz, has refuted the myth of America's invincibility. Supreme Leader of the Revolution | 13 November 1405 | Video",
+      "summary_en": "Storm on the way! Now the scene of the Persian Gulf, particularly the Strait of Hormuz, has refuted the myth of America's invincibility. Supreme Leader of the Revolution | 13 November 1405 | Video",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/379095",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-20T16:49:55Z",
+      "title": "انفجار دو نفتکش متخلف در غرب تنگه هرمز و شمال جزیره غنم؛ هشدارهای دریایی تشریفاتی نیستند 🔹 روابط عمومی نیروی…",
+      "url": "https://t.me/iribnews/379095",
+      "summary": "انفجار دو نفتکش متخلف در غرب تنگه هرمز و شمال جزیره غنم؛ هشدارهای دریایی تشریفاتی نیستند 🔹 روابط عمومی نیروی دریایی سپاه پاسداران انقلاب اسلامی: عصر امروز، دو فروند نفتکش متخلف هنگام عبور از مسیرهای غیرمجاز تنگه هرمز، بر اثر برخورد با مین‌های دریایی دچار انفجار و آتش‌سوزی شدید شدند. یکی از این نفتکش‌ها در شمال جزیره غنم و دیگری در محدوده غربی تنگه هرمز گرفتار انفجار شد. 🔹 نیروی دریایی سپاه قاطعانه اعلام می‌کند: مقررات تردد دریایی بارها از طریق اطلاعیه‌های رسمی و ایستگاه‌های رادیویی به شناورها ابلاغ شده است. مالکان و فرماندهان کشتی‌ها مسئول رعایت این مقررات‌اند و هرگونه سرپیچی از آن، با برخورد ",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/379095"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Explosion of two violating tankers west of the Strait of Hormuz and north of Qeshm Island; maritime warnings are not ceremonial. Public relations of the Islamic Revolutionary Guards Corps Navy:",
+      "summary_en": "Explosion of two violating tankers west of the Strait of Hormuz and north of Qeshm Island; maritime warnings are not ceremonial. Public relations of the Islamic Revolutionary Guards Corps Navy: This afternoon, two violating tankers caught fire and exploded severely after striking naval mines while passing through unauthorised routes in the Strait of Hormuz. One of these tankers exploded north of Qeshm Island and the other in the western perimeter of the Strait of Hormuz. The Navy of the Sepah declares unequivocally: maritime traffic regulations have been repeatedly communicated to vessels through official notices and radio stations. Ship owners and commanders are responsible for complying with these regulations and any violation of them will be met with...",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:defapress_ir/75191",
+      "source": "Regime channels",
+      "source_detail": "Defa Press — IRGC-affiliated defence press · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-20T16:48:01Z",
+      "title": "💢 ادامه تظاهرات و تجمعات در شهرهای عراق در حمایت از مقاومت کتائب حزب‌الله 🔸 شهرهای مختلف عراق امروز نیز شاهد…",
+      "url": "https://t.me/defapress_ir/75191",
+      "summary": "💢 ادامه تظاهرات و تجمعات در شهرهای عراق در حمایت از مقاومت کتائب حزب‌الله 🔸 شهرهای مختلف عراق امروز نیز شاهد برگزاری تجمعات و تظاهرات در حمایت از مقاومت به ویژه کتائب حزب‌الله است. 🔸 منابع عراقی تصاویری از راهپیمایی شهروندان با خودرو و موتور و با اهتزاز پرچم‌های مقاومت در استان دیالی منتشر کردند. این منابع اعلام کردند شهروندان عراقی امروز نیز برای بیعت با کتائب حزب‌الله به خیابان‌ها آمدند. 🔸 شهر بزرگ بصره در جنوب عراق ، استان‌های واسط و بابل هم شاهد تجمعات خودجوش مردمی در حمایت از کتائب حزب‌الله از جنبش‌های مقاومت اسلامی عراق است. 🔸 شهروندان عراقی در تجمعات خود تصاویر رهبران و فرماندهان محور م",
+      "details": {
+        "channel_handle": "defapress_ir",
+        "channel_display": "Defa Press",
+        "language": "fa",
+        "post_id": "defapress_ir/75191"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Continuing demonstrations and gatherings in Iraqi cities in support of the resistance Kataib Hezbollah. Various Iraqi cities witnessed gatherings and demonstrations today in support of the resistance, particularly Kataib Hezbollah.",
+      "summary_en": "Continuing demonstrations and gatherings in Iraqi cities in support of the resistance Kataib Hezbollah. Various Iraqi cities witnessed gatherings and demonstrations today in support of the resistance, particularly Kataib Hezbollah. Iraqi sources released images of citizens' car and motorcycle processions with resistance flags in Diyala Province. These sources announced that Iraqi citizens took to the streets today to pledge allegiance with Kataib Hezbollah. The major city of Basra in southern Iraq, as well as Wasit and Babel provinces, witnessed spontaneous popular gatherings in support of Kataib Hezbollah from Iraqi Islamic resistance movements. Iraqi citizens in the gatherings displayed images of leaders and commanders of the axis of...",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/379094",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-20T16:43:09Z",
+      "title": "شکست دوباره کنگره آمریکا برای تصویب بودجه نظامی پنتاگون 🔹 آسوشیتدپرس گزارش داد سنای آمریکا نتوانست لایحه…",
+      "url": "https://t.me/iribnews/379094",
+      "summary": "شکست دوباره کنگره آمریکا برای تصویب بودجه نظامی پنتاگون 🔹 آسوشیتدپرس گزارش داد سنای آمریکا نتوانست لایحه بودجه نظامی این کشور به ارزش حدود یک تریلیون دلار را برای بررسی و تصویب پیش ببرد؛ اتفاقی که رکورد ۶۵ سال تصویب پیاپی این لایحه را با وقفه روبه‌رو کرد. 🔹 این لایحه با ۵۶ رأی موافق در برابر ۴۲ رأی مخالف، نتوانست حداقل ۶۰ رأی لازم را کسب کند. @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/379094"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "US Congress fails again to pass Pentagon military budget. Associated Press reported that the US Senate was unable to advance a military budget bill worth around one trillion dollars for review and approval; an event that interrupted a record 65 years of consecutive passage of this bill.",
+      "summary_en": "US Congress fails again to pass Pentagon military budget. Associated Press reported that the US Senate was unable to advance a military budget bill worth around one trillion dollars for review and approval; an event that interrupted a record 65 years of consecutive passage of this bill. This bill with 56 votes in favour against 42 votes against failed to obtain the minimum 60 votes required.",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:defapress_ir/75190",
+      "source": "Regime channels",
+      "source_detail": "Defa Press — IRGC-affiliated defence press · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-20T16:39:31Z",
+      "title": "💢 شکار نفتکش‌های متخلف اماراتی در سواحل عراق 🔸 اکانت منچ اوسینت می‌گوید که ۲ نفتکش منفجر شده در نزدیکی بصره،…",
+      "url": "https://t.me/defapress_ir/75190",
+      "summary": "💢 شکار نفتکش‌های متخلف اماراتی در سواحل عراق 🔸 اکانت منچ اوسینت می‌گوید که ۲ نفتکش منفجر شده در نزدیکی بصره، اماراتی بوده‌اند و نقش زیادی در طرح سنتکام برای قاچاق نفت از خلیج فارس داشته‌اند. 🔸 ساعتی پیش ۲ نفتکش درحال عملیات انتقال کشتی به کشتی نفت در سواحل استان بصره عراق با پهپاد هدف گرفته شدند. @Defapress_ir",
+      "details": {
+        "channel_handle": "defapress_ir",
+        "channel_display": "Defa Press",
+        "language": "fa",
+        "post_id": "defapress_ir/75190"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Hunting violating UAE tankers off Iraqi coasts. OSINT account says that the 2 tankers exploded near Basra were Emirati and played a large role in Centcom's plan to smuggle oil from the Persian Gulf.",
+      "summary_en": "Hunting violating UAE tankers off Iraqi coasts. OSINT account says that the 2 tankers exploded near Basra were Emirati and played a large role in Centcom's plan to smuggle oil from the Persian Gulf. Hours ago, 2 tankers were targeted by drone while conducting ship-to-ship oil transfer operations off Basra coast, Iraq.",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/379093",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-20T16:37:17Z",
+      "title": "🎦 لحظه سرنگونی جنگنده اماراتی توسط ایران در آسمان قشم طی جنگ ۴۰ روزه @iribnews",
+      "url": "https://t.me/iribnews/379093",
+      "summary": "🎦 لحظه سرنگونی جنگنده اماراتی توسط ایران در آسمان قشم طی جنگ ۴۰ روزه @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/379093"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Moment of downing of Emirati fighter jet by Iran over Qeshm airspace during the 40-day war",
+      "summary_en": "Moment of downing of Emirati fighter jet by Iran over Qeshm airspace during the 40-day war",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:defapress_ir/75189",
+      "source": "Regime channels",
+      "source_detail": "Defa Press — IRGC-affiliated defence press · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-20T16:34:28Z",
+      "title": "🎥 لحظه سرنگونی جنگنده اماراتی توسط پدافند ایران در آسمان قشم طی جنگ ۴۰ روزه 🔸 انتشار برای نخستین بار…",
+      "url": "https://t.me/defapress_ir/75189",
+      "summary": "🎥 لحظه سرنگونی جنگنده اماراتی توسط پدافند ایران در آسمان قشم طی جنگ ۴۰ روزه 🔸 انتشار برای نخستین بار @Defapress_ir",
+      "details": {
+        "channel_handle": "defapress_ir",
+        "channel_display": "Defa Press",
+        "language": "fa",
+        "post_id": "defapress_ir/75189"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Moment of downing of Emirati fighter jet by Iran's air defence over Qeshm airspace during the 40-day war. Released for the first time",
+      "summary_en": "Moment of downing of Emirati fighter jet by Iran's air defence over Qeshm airspace during the 40-day war. Released for the first time",
+      "has_figures": false
+    },
+    {
+      "id": "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n54gljj3jt2r",
+      "source": "Jerusalem Post",
+      "source_detail": "The Jerusalem Post · Bluesky",
+      "source_tier": 2,
+      "category": "jpost-bsky",
+      "published_at": "2026-12-20T16:21:41.389000Z",
+      "title": "Israel appears close to reaching a deal with Egypt and the Board of Peace, the body overseeing Gaza’s governance, that would allow hundreds…",
+      "url": "https://www.jpost.com/middle-east/article-918801",
+      "summary": "Israel appears close to reaching a deal with Egypt and the Board of Peace, the body overseeing Gaza’s governance, that would allow hundreds of Egyptian workers into the Gaza Strip, security officials said on Sunday.\n\nwww.jpost.com/middle-east/...",
+      "details": {
+        "handle": "thejerusalempost.bsky.social"
+      },
+      "tags": [
+        "bluesky",
+        "israeli-press",
+        "english"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/379092",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-20T16:18:25Z",
+      "title": "🎦 مدیرعامل شرکت ملی حفاری: بالاترین متراژ حفاری چاه‌های نفت و گاز در هفت سال گذشته با دستیابی به رقم ۱۳۰ هزار…",
+      "url": "https://t.me/iribnews/379092",
+      "summary": "🎦 مدیرعامل شرکت ملی حفاری: بالاترین متراژ حفاری چاه‌های نفت و گاز در هفت سال گذشته با دستیابی به رقم ۱۳۰ هزار متر حفاری به ثبت رسید. @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/379092"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Chief Executive of National Drilling Company: Highest footage of oil and gas well drilling in the past seven years achieved a figure of 130,000 metres of drilling.",
+      "summary_en": "Chief Executive of National Drilling Company: Highest footage of oil and gas well drilling in the past seven years achieved a figure of 130,000 metres of drilling.",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/379091",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-20T16:11:01Z",
+      "title": "📸 نبض امید| اخبار مثبت بخوانید 🔹 اخبار مثبت/ یکشنبه ۲۹ آذر ۱۴۰۵ @iribnews",
+      "url": "https://t.me/iribnews/379091",
+      "summary": "📸 نبض امید| اخبار مثبت بخوانید 🔹 اخبار مثبت/ یکشنبه ۲۹ آذر ۱۴۰۵ @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/379091"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Pulse of Hope | Read positive news. Positive news / Sunday 29 Azar 1405",
+      "summary_en": "Pulse of Hope | Read positive news. Positive news / Sunday 29 Azar 1405",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:defapress_ir/75188",
+      "source": "Regime channels",
+      "source_detail": "Defa Press — IRGC-affiliated defence press · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-20T16:09:59Z",
+      "title": "💢 رونمایی از دو کتاب جدید درباره حماسه‌های گردان حبیب و زندگی شهید حسن محقق در تهران 🔸 در آیین ویژه‌ای که در…",
+      "url": "https://t.me/defapress_ir/75188",
+      "summary": "💢 رونمایی از دو کتاب جدید درباره حماسه‌های گردان حبیب و زندگی شهید حسن محقق در تهران 🔸 در آیین ویژه‌ای که در سالن شهید رشادی با حضور جمعی از فرماندهان، رزمندگان گردان حبیب (لشکر ۲۷ محمد  رسول الله) و خانواده‌های معظم شهدا برگزار شد، از دو کتاب جدید با موضوعات دفاع مقدس و زندگی فرماندهان شهید رونمایی گردید. 🔸 سردار حسن‌زاده، فرمانده سپاه تهران، در این مراسم ضمن خیر مقدم به پیشکسوتان گردان حبیب و تجلیل از خانواده‌های شهدا، به بررسی ویژگی‌های شخصیتی و نقش‌آفرینی‌های شهید حاج حسن محقق پرداخت. 🔸 وی با اشاره به رونمایی از کتاب «مردی از آسمان چهارم»، تأکید کرد که این اثر، برخلاف بسیاری از کتاب‌ها، در",
+      "details": {
+        "channel_handle": "defapress_ir",
+        "channel_display": "Defa Press",
+        "language": "fa",
+        "post_id": "defapress_ir/75188"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Unveiling of two new books on the epics of Habib Unit and the life of Martyr Hassan Mohaqqeq in Tehran. In a special ceremony held at Shahid Rashadi Hall with the presence of a number of commanders, fighters of Habib Unit (27th Division Mohammad Rasul Allah) and families of the martyrs, two new books with subjects of sacred defence and the life of martyr commanders were unveiled.",
+      "summary_en": "Unveiling of two new books on the epics of Habib Unit and the life of Martyr Hassan Mohaqqeq in Tehran. In a special ceremony held at Shahid Rashadi Hall with the presence of a number of commanders, fighters of Habib Unit (27th Division Mohammad Rasul Allah) and families of the martyrs, two new books with subjects of sacred defence and the life of martyr commanders were unveiled. General Hasanzadeh, commander of Tehran Sepah, in this ceremony while welcoming the veterans of Habib Unit and honouring the families of the martyrs, examined the personality traits and role-playing of Martyr Haj Hassan Mohaqqeq. He, referring to the unveiling of the book 'A Man from the Fourth Sky', stressed that this work, contrary to many books, is...",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/379090",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-20T16:09:23Z",
+      "title": "🎦 امروز در بیروت چه گذشت؟ 🔹 خبرنگار صداوسیما در بیروت: از دو مسیر به سمت حامیان مقاومت تیراندازی شد. برخی…",
+      "url": "https://t.me/iribnews/379090",
+      "summary": "🎦 امروز در بیروت چه گذشت؟ 🔹 خبرنگار صداوسیما در بیروت: از دو مسیر به سمت حامیان مقاومت تیراندازی شد. برخی منابع از شهادت ۳ نفر خبر دادند. @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/379090"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "What happened in Beirut today? IRIB correspondent in Beirut: Gunfire was directed at resistance supporters from two directions. Some sources reported the martyrdom of 3 people.",
+      "summary_en": "What happened in Beirut today? IRIB correspondent in Beirut: Gunfire was directed at resistance supporters from two directions. Some sources reported the martyrdom of 3 people.",
+      "has_figures": false
+    },
+    {
+      "id": "x_via_rssapp:2c792a3b8ac9a72dbd1c5b1aa317649b",
+      "source": "CENTCOM",
+      "source_detail": "U.S. Central Command · X (via rss.app)",
+      "source_tier": 2,
+      "category": "centcom-x",
+      "published_at": "2026-12-20T16:08:00Z",
+      "title": "USS George H.W. Bush (CVN 77) sails in the Arabian Sea. Two aircraft carriers continue to support CENTCOM…",
+      "url": "https://x.com/CENTCOM/status/2134682479948607828",
+      "summary": "USS George H.W. Bush (CVN 77) sails in the Arabian Sea. Two aircraft carriers continue to support CENTCOM operations in the Middle East.— U.S. Central Command (@CENTCOM) Dec 20, 2026",
+      "details": {
+        "handle": "@CENTCOM"
+      },
+      "tags": [
+        "x-twitter",
+        "official-body",
+        "claim"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/379089",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-20T16:05:02Z",
+      "title": "برنز والیبال جهان به نماینده ایران رسید 🔹 فولاد سیرجان با شکست ۳ - ۲ الاهلی مصر سوم جهان شد @iribnews",
+      "url": "https://t.me/iribnews/379089",
+      "summary": "برنز والیبال جهان به نماینده ایران رسید 🔹 فولاد سیرجان با شکست ۳ - ۲ الاهلی مصر سوم جهان شد @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/379089"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Bronze in world volleyball goes to Iran's representative. Foolad Sirjan finished third in the world with a 3-2 defeat to Al-Ahly Egypt.",
+      "summary_en": "Bronze in world volleyball goes to Iran's representative. Foolad Sirjan finished third in the world with a 3-2 defeat to Al-Ahly Egypt.",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:defapress_ir/75187",
+      "source": "Regime channels",
+      "source_detail": "Defa Press — IRGC-affiliated defence press · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-20T16:01:15Z",
+      "title": "💢 فرماندار ملارد: هنوز با قطعیت نمی‌توان درباره علت واقعه امروز صفادشت صحبت کرد 🔸 «سید اصغر تقوی» فرماندار…",
+      "url": "https://t.me/defapress_ir/75187",
+      "summary": "💢 فرماندار ملارد: هنوز با قطعیت نمی‌توان درباره علت واقعه امروز صفادشت صحبت کرد 🔸 «سید اصغر تقوی» فرماندار شهرستان ملارد در گفتگو با خبرنگار تسنیم در غرب استان تهران با اشاره به واقعه امروز در صفادشت اظهار داشت: هنوز با قطعیت نمی‌توانیم بگوییم که واقعه امنیتی بوده است؛ اما در حال بررسی کامل موضوع هستیم. 🔸 دو نفر در این واقعه جان باخته‌اند که یکی از آنها صاحب یک شرکت و دیگری راننده بوده است؛ این دوستان در بخش خصوصی فعال بوده‌اند و در حال حاضر سمتی در مجموعه خاصی نداشته‌اند. 🔸 اینکه انفجاری صورت گرفته درست است امّا نیسانی که در صحنه بوده گازسوز بوده است و این احتمال هم وجود دارد که انفجار به دلی",
+      "details": {
+        "channel_handle": "defapress_ir",
+        "channel_display": "Defa Press",
+        "language": "fa",
+        "post_id": "defapress_ir/75187"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Governor of Malard: We cannot say with certainty about the cause of today's incident in Safadasht. Seyyed Asghar Taqavi, governor of Malard County, in a conversation with Tasnim reporter in western Tehran Province, referring to today's incident in Safadasht, said: We cannot say with certainty yet that this was a security incident; but we are conducting a full investigation of the matter.",
+      "summary_en": "Governor of Malard: We cannot say with certainty about the cause of today's incident in Safadasht. Seyyed Asghar Taqavi, governor of Malard County, in a conversation with Tasnim reporter in western Tehran Province, referring to today's incident in Safadasht, said: We cannot say with certainty yet that this was a security incident; but we are conducting a full investigation of the matter. Two people lost their lives in this incident, one of whom was a company owner and the other a driver; these individuals were active in the private sector and currently held no position in any particular organisation. It is true an explosion took place, but the Nissan at the scene was gas-fuelled and there is also the possibility that the explosion occurred due to...",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:iribnews/379087",
+      "source": "Regime channels",
+      "source_detail": "IRIB — Iranian state broadcaster · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-20T15:59:01Z",
+      "title": "🎦 پزشکیان: مردم عزیز با حضورشان در خیابان دشمن را مبهوت کردند 🔹 اتحاد و انسجام داروی نجات‌بخش کشور است 🔹 از…",
+      "url": "https://t.me/iribnews/379087",
+      "summary": "🎦 پزشکیان: مردم عزیز با حضورشان در خیابان دشمن را مبهوت کردند 🔹 اتحاد و انسجام داروی نجات‌بخش کشور است 🔹 از مردم کشور و روابط عمومی دستگاه‌ها و وزارتخانه‌ها به منظور مدیریت مصرف سوخت قدردانی می‌کنیم. @iribnews",
+      "details": {
+        "channel_handle": "iribnews",
+        "channel_display": "IRIB",
+        "language": "fa",
+        "post_id": "iribnews/379087"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Pezeshkian: Dear people, with their presence in the streets, astounded the enemy. National unity and cohesion is the life-saving remedy for the country. We thank the people of the country and the public relations of government organisations and ministries for fuel consumption management.",
+      "summary_en": "Pezeshkian: Dear people, with their presence in the streets, astounded the enemy. National unity and cohesion is the life-saving remedy for the country. We thank the people of the country and the public relations of government organisations and ministries for fuel consumption management.",
+      "has_figures": false
+    },
+    {
+      "id": "telegram:defapress_ir/75186",
+      "source": "Regime channels",
+      "source_detail": "Defa Press — IRGC-affiliated defence press · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-20T15:30:38Z",
+      "title": "💢 پزشکیان: هیچ خیانتی بالاتر از برهم زدن انسجام ملی نیست/ حضور مردم در صحنه، توطئه دشمنان را ناکام گذاشت 🔸…",
+      "url": "https://t.me/defapress_ir/75186",
+      "summary": "💢 پزشکیان: هیچ خیانتی بالاتر از برهم زدن انسجام ملی نیست/ حضور مردم در صحنه، توطئه دشمنان را ناکام گذاشت 🔸 رئیس‌جمهور جلسه شورای اطلاع‌رسانی دولت، با تأکید بر لزوم صیانت از وحدت کلمه و انسجام جامعه، گفت: مردم بودند که با حضور خود اجازه ندادند دشمنان به اهدافشان در ایجاد آشوب و بی‌ثباتی داخلی دست پیدا کنند. 🔸 اگر همراهی مردم نبود، ما به این مرحله نمی‌رسیدیم. با وجود همه کمبود‌ها و بحران‌ها، همواره قدردان همراهی این مردم بزرگوار هستیم و تمام هدف و دغدغه ما خدمت به همین مردم است. 🔸 آمریکا غلط می‌کند که تصور کند، می‌تواند با محاصره و ایجاد مشکل برای کشور، ما را تحت فشار قرار دهد یا چشم طمع به سرزم",
+      "details": {
+        "channel_handle": "defapress_ir",
+        "channel_display": "Defa Press",
+        "language": "fa",
+        "post_id": "defapress_ir/75186"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Pezeshkian: No betrayal is greater than undermining national cohesion / The presence of people in the arena thwarted the plots of enemies. President held a session of the government information council, emphasising the need to protect national unity and social cohesion, saying:",
+      "summary_en": "Pezeshkian: No betrayal is greater than undermining national cohesion / The presence of people in the arena thwarted the plots of enemies. President held a session of the government information council, emphasising the need to protect national unity and social cohesion, saying: It was the people who, by their presence, did not allow enemies to achieve their goals in creating turmoil and internal instability. If it were not for the people's cooperation, we would not have reached this point. Despite all the shortcomings and crises, we are always grateful for the cooperation of this great people and all our goals and concerns are serving this same people. America is mistaken in thinking it can pressure us through siege and creating problems for the country or cast a covetous eye on our territory...",
+      "has_figures": false
+    },
+    {
+      "id": "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n54bqoqezk26",
+      "source": "Jerusalem Post",
+      "source_detail": "The Jerusalem Post · Bluesky",
+      "source_tier": 2,
+      "category": "jpost-bsky",
+      "published_at": "2026-12-20T14:55:06.070000Z",
+      "title": "Critics challenging the authority of Ayatollah Mojtaba Khamenei could face prosecution on national security charges, Iran’s Assembly of…",
+      "url": "https://jpost.com/middle-east/iran-news/article-918789",
+      "summary": "Critics challenging the authority of Ayatollah Mojtaba Khamenei could face prosecution on national security charges, Iran’s Assembly of Experts warned on Saturday.\njpost.com/middle-east/iran-news/article-918789",
+      "details": {
+        "handle": "thejerusalempost.bsky.social"
+      },
+      "tags": [
+        "bluesky",
+        "israeli-press",
+        "english"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "iranintl:https://www.iranintl.com/en/202612206529",
+      "source": "Iran International",
+      "source_detail": "Opposition outlet, London",
+      "source_tier": 3,
+      "category": "iran-news",
+      "published_at": "2026-12-20T14:51:26Z",
+      "title": "Car blast near Tehran kills tech firm manager in suspected assassination",
+      "url": "https://www.iranintl.com/en/202612206529",
+      "summary": "A car explosion west of Tehran killed a technology company manager and a driver on Sunday in what media affiliated with the Revolutionary Guards described as a suspected assassination, though a local official said the cause remained under investigation.",
+      "details": {},
+      "tags": [
+        "iran-domestic"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n54a3o7lnp23",
+      "source": "Jerusalem Post",
+      "source_detail": "The Jerusalem Post · Bluesky",
+      "source_tier": 2,
+      "category": "jpost-bsky",
+      "published_at": "2026-12-20T14:25:27.128000Z",
+      "title": "One person was killed, and three were injured in gunfire near a mass anti-government Hezbollah protest as the rally wrapped up on Sunday.",
+      "url": "https://www.jpost.com/middle-east/article-918775",
+      "summary": "One person was killed, and three were injured in gunfire near a mass anti-government Hezbollah protest as the rally wrapped up on Sunday.\n\nwww.jpost.com/middle-east/...",
+      "details": {
+        "handle": "thejerusalempost.bsky.social"
+      },
+      "tags": [
+        "bluesky",
+        "israeli-press",
+        "english"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n547pzmrex23",
+      "source": "Jerusalem Post",
+      "source_detail": "The Jerusalem Post · Bluesky",
+      "source_tier": 2,
+      "category": "jpost-bsky",
+      "published_at": "2026-12-20T14:18:54.774753Z",
+      "title": "Lapid urges France to help end 'smear campaign' against IDF soldiers in Gaza",
+      "url": "https://bsky.app/profile/thejerusalempost.bsky.social/post/3n547pzmrex23",
+      "summary": "Lapid urges France to help end 'smear campaign' against IDF soldiers in Gaza",
+      "details": {
+        "handle": "thejerusalempost.bsky.social"
+      },
+      "tags": [
+        "bluesky",
+        "israeli-press",
+        "english"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n547kxxw7r2q",
+      "source": "Jerusalem Post",
+      "source_detail": "The Jerusalem Post · Bluesky",
+      "source_tier": 2,
+      "category": "jpost-bsky",
+      "published_at": "2026-12-20T14:16:06.823000Z",
+      "title": "Several people were wounded in gunfire near a mass Hezbollah protest as the rally wrapped up, after Hezbollah chief Naim Qassem called for…",
+      "url": "https://www.jpost.com/middle-east/article-918775",
+      "summary": "Several people were wounded in gunfire near a mass Hezbollah protest as the rally wrapped up, after Hezbollah chief Naim Qassem called for the expulsion of US ambassador Michael Issa from Lebanon.\n\nwww.jpost.com/middle-east/...",
+      "details": {
+        "handle": "thejerusalempost.bsky.social"
+      },
+      "tags": [
+        "bluesky",
+        "israeli-press",
+        "english"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n547hbyrlx24",
+      "source": "Jerusalem Post",
+      "source_detail": "The Jerusalem Post · Bluesky",
+      "source_tier": 2,
+      "category": "jpost-bsky",
+      "published_at": "2026-12-20T14:14:02.320945Z",
+      "title": "Netanyahu to deliver statement on Iran at 6 p.m.",
+      "url": "https://bsky.app/profile/thejerusalempost.bsky.social/post/3n547hbyrlx24",
+      "summary": "Netanyahu to deliver statement on Iran at 6 p.m.",
+      "details": {
+        "handle": "thejerusalempost.bsky.social"
+      },
+      "tags": [
+        "bluesky",
+        "israeli-press",
+        "english"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n546kaqh7p2u",
+      "source": "Jerusalem Post",
+      "source_detail": "The Jerusalem Post · Bluesky",
+      "source_tier": 2,
+      "category": "jpost-bsky",
+      "published_at": "2026-12-20T13:57:48.672000Z",
+      "title": "The Hamas-affiliated report on faction involvement in Gaza police training is little more than “an opinion piece,” a Dahlan spokesperson…",
+      "url": "https://www.jpost.com/middle-east/article-918780",
+      "summary": "The Hamas-affiliated report on faction involvement in Gaza police training is little more than “an opinion piece,” a Dahlan spokesperson told The Jerusalem Post on Sunday.\nwww.jpost.com/middle-east/...",
+      "details": {
+        "handle": "thejerusalempost.bsky.social"
+      },
+      "tags": [
+        "bluesky",
+        "israeli-press",
+        "english"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n545k4qwth2y",
+      "source": "Jerusalem Post",
+      "source_detail": "The Jerusalem Post · Bluesky",
+      "source_tier": 2,
+      "category": "jpost-bsky",
+      "published_at": "2026-12-20T13:39:50.959000Z",
+      "title": "Normalization with Israel could deal Hezbollah a decisive blow, Dr. Ali Khalife, a prominent Lebanese Shia academic who ran against…",
+      "url": "https://www.jpost.com/middle-east/article-918776",
+      "summary": "Normalization with Israel could deal Hezbollah a decisive blow, Dr. Ali Khalife, a prominent Lebanese Shia academic who ran against Hezbollah in 2022, said last week.\nwww.jpost.com/middle-east/...",
+      "details": {
+        "handle": "thejerusalempost.bsky.social"
+      },
+      "tags": [
+        "bluesky",
+        "israeli-press",
+        "english"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "x_via_rssapp:9338b40354a80c2cb4b0c81f1f0859ff",
+      "source": "Manni Fabian",
+      "source_detail": "Times of Israel · military correspondent · X (via rss.app)",
+      "source_tier": 2,
+      "category": "manniefabian-x",
+      "published_at": "2026-12-20T13:31:00Z",
+      "title": "The Saudi Al Arabiya outlet reports that one of those killed in the explosion near Tehran was a \"senior…",
+      "url": "https://x.com/manniefabian/status/2134642950282043563",
+      "summary": "The Saudi Al Arabiya outlet reports that one of those killed in the explosion near Tehran was a \"senior expert at a company involved in nuclear technology.\"Emanuel (Mannie) Fabian (@manniefabian)An Iranian technological specialist and his driver were killed in a car explosion west of Iran’s capital Tehran, according to state media, which described the incident as an \"assassination.\"\n\nThe Tasnim news agency says that the blast in Safadasht had a \"security-related motive.\"\n\nAccording to Tasnim, at around 8:30 a.m. local, a pickup truck exploded along a route being taken by a \"senior expert and s",
+      "details": {
+        "handle": "@manniefabian"
+      },
+      "tags": [
+        "x-twitter",
+        "journalist"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "x_via_rssapp:a23cd098acd8ba9028bd1160fcb322f6",
+      "source": "Manni Fabian",
+      "source_detail": "Times of Israel · military correspondent · X (via rss.app)",
+      "source_tier": 2,
+      "category": "manniefabian-x",
+      "published_at": "2026-12-20T12:56:00Z",
+      "title": "An Iranian technological specialist and his driver were killed in a car explosion west of Iran’s capital Tehran, according to state media, which described the incident as an \"assassination.\" The Tasnim news agency says that the blast in Safadasht had a \"security-related motive.\" According to Tasnim, at around 8:30 a.m. local, a pickup truck exploded along a route being taken by a \"senior expert and specialist working for a knowledge-based company.\" The blast killed the specialist and his driver, Tasnim reports, adding that the full circumstances of the incident remain under investigation.",
+      "url": "https://x.com/manniefabian/status/2134634077927964966",
+      "summary": "An Iranian technological specialist and his driver were killed in a car explosion west of Iran’s capital Tehran, according to state media, which described the incident as an \"assassination.\"\n\nThe Tasnim news agency says that the blast in Safadasht had a \"security-related motive.\"\n\nAccording to Tasnim, at around 8:30 a.m. local, a pickup truck exploded along a route being taken by a \"senior expert and specialist working for a knowledge-based company.\"\n\nThe blast killed the specialist and his driver, Tasnim reports, adding that the full circumstances of the incident remain under investigation.— ",
+      "details": {
+        "handle": "@manniefabian"
+      },
+      "tags": [
+        "x-twitter",
+        "journalist"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n542d7voow2x",
+      "source": "Jerusalem Post",
+      "source_detail": "The Jerusalem Post · Bluesky",
+      "source_tier": 2,
+      "category": "jpost-bsky",
+      "published_at": "2026-12-20T12:42:17.095763Z",
+      "title": "IDF kills two terrorists in Gaza overnight",
+      "url": "https://bsky.app/profile/thejerusalempost.bsky.social/post/3n542d7voow2x",
+      "summary": "IDF kills two terrorists in Gaza overnight",
+      "details": {
+        "handle": "thejerusalempost.bsky.social"
+      },
+      "tags": [
+        "bluesky",
+        "israeli-press",
+        "english"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "telegram:rahbar_ir/1590",
+      "source": "Regime channels",
+      "source_detail": "Khamenei’s office — Iran Supreme Leader · Telegram",
+      "source_tier": 4,
+      "category": "telegram-claim",
+      "published_at": "2026-12-20T12:09:44Z",
+      "title": "🖼 اهل سنّت در برابر استکبار ✏️ در تاریخ معاصر کشورهای مختلف جهان شاهد پرچم‌داری علمای اهل سنّت بوده‌اند که تن…",
+      "url": "https://t.me/rahbar_ir/1590",
+      "summary": "🖼 اهل سنّت در برابر استکبار ✏️ در تاریخ معاصر کشورهای مختلف جهان شاهد پرچم‌داری علمای اهل سنّت بوده‌اند که تن به ذلّت تسلیم در مقابل استعمار و استکبار ندادند. شخصیّت‌های نامداری چون «عز‌الدّین قسّام» در شام و فلسطین، و «شیخ عمر مختار» در شمال آفریقا، تجسّم پیوند علم و شمشیر و بصیرت در برابر مستکبران و اشغالگران بوده‌اند. مجاهدان و سرداران نامدار گروه‌های فلسطینی همچون «شهیدان اسماعیل هنیّه و یحیی سنوار» نیز، سند افتخارآمیز دیگری بر جهاد و استقامت اهل سنّت در مقابل ظالمان و جنایت‌کاران هستند. ✍ رهبر معظّم انقلاب | ۱۸/آذر/۱۴۰۵ ▪️ #لوح 💻 @Rahbar_ir",
+      "details": {
+        "channel_handle": "rahbar_enghelab_ir",
+        "channel_display": "Khamenei’s office",
+        "language": "fa",
+        "post_id": "rahbar_ir/1590"
+      },
+      "tags": [
+        "telegram",
+        "claim",
+        "fa"
+      ],
+      "title_en": "Sunnis against arrogance. In contemporary history, we have witnessed the standard-bearing of Sunni scholars in various countries around the world who did not yield to humiliation and submission before colonialism and arrogance. Prominent figures such as Izz al-Din al-Qassam in Syria and Palestine, and Sheikh Omar Mukhtar in North Africa, have embodied the connection of knowledge and sword and insight against the mighty and occupiers. Mujahideen and renowned commanders of Palestinian groups such as 'Martyrs Ismail Haniyeh and Yahya Sinwar' are yet another glorious testament to the jihad and steadfastness of Sunnis against oppressors and criminals. Supreme Leader of the Revolution | 18 Azar 1405",
+      "summary_en": "Sunnis against arrogance. In contemporary history, we have witnessed the standard-bearing of Sunni scholars in various countries around the world who did not yield to humiliation and submission before colonialism and arrogance. Prominent figures such as Izz al-Din al-Qassam in Syria and Palestine, and Sheikh Omar Mukhtar in North Africa, have embodied the connection of knowledge and sword and insight against the mighty and occupiers. Mujahideen and renowned commanders of Palestinian groups such as 'Martyrs Ismail Haniyeh and Yahya Sinwar' are yet another glorious testament to the jihad and steadfastness of Sunnis against oppressors and criminals. Supreme Leader of the Revolution | 18 Azar 1405",
+      "has_figures": false
+    },
+    {
+      "id": "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n53yhwdrf32y",
+      "source": "Jerusalem Post",
+      "source_detail": "The Jerusalem Post · Bluesky",
+      "source_tier": 2,
+      "category": "jpost-bsky",
+      "published_at": "2026-12-20T12:09:08.413000Z",
+      "title": "Analysis: Protests in Beirut and Baghdad highlight the growing pressure on Iranian-backed militias as Lebanon and Iraq seek to restore…",
+      "url": "https://www.jpost.com/middle-east/article-918765",
+      "summary": "Analysis: Protests in Beirut and Baghdad highlight the growing pressure on Iranian-backed militias as Lebanon and Iraq seek to restore state control over weapons.\nwww.jpost.com/middle-east/...",
+      "details": {
+        "handle": "thejerusalempost.bsky.social"
+      },
+      "tags": [
+        "bluesky",
+        "israeli-press",
+        "english"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "x_via_rssapp:d560f34868319c38f95330646fff6737",
+      "source": "Manni Fabian",
+      "source_detail": "Times of Israel · military correspondent · X (via rss.app)",
+      "source_tier": 2,
+      "category": "manniefabian-x",
+      "published_at": "2026-12-20T12:09:00Z",
+      "title": "Two armed Palestinians who approached the \"Yellow Line\" in the southern Gaza Strip last night were struck and killed, the military says. The IDF says the two gunmen were identified approaching the ceasefire line and they posed \"a real threat to the forces.\" After they were spotted, the pair were \"eliminated to remove the threat,\" the military says.",
+      "url": "https://x.com/manniefabian/status/2134622172492501250",
+      "summary": "Two armed Palestinians who approached the \"Yellow Line\" in the southern Gaza Strip last night were struck and killed, the military says.\n\nThe IDF says the two gunmen were identified approaching the ceasefire line and they posed \"a real threat to the forces.\"\n\nAfter they were spotted, the pair were \"eliminated to remove the threat,\" the military says. \nVideo\n  — Emanuel (Mannie) Fabian (@manniefabian) Dec 20, 2026",
+      "details": {
+        "handle": "@manniefabian"
+      },
+      "tags": [
+        "x-twitter",
+        "journalist"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n53ujn2lwi24",
+      "source": "Jerusalem Post",
+      "source_detail": "The Jerusalem Post · Bluesky",
+      "source_tier": 2,
+      "category": "jpost-bsky",
+      "published_at": "2026-12-20T10:58:30.705000Z",
+      "title": "A London art gallery is displaying photographs taken from IDF soldiers’ personal dating app profiles, apparently without their consent, as…",
+      "url": "https://www.jpost.com/diaspora/article-918756",
+      "summary": "A London art gallery is displaying photographs taken from IDF soldiers’ personal dating app profiles, apparently without their consent, as part of an exhibition focusing on the Gaza war. \nwww.jpost.com/diaspora/art...",
+      "details": {
+        "handle": "thejerusalempost.bsky.social"
+      },
+      "tags": [
+        "bluesky",
+        "israeli-press",
+        "english"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "x_via_rssapp:77be37162fa1f4eff9639f326bb72964",
+      "source": "Avichay Adraee",
+      "source_detail": "IDF Arabic spokesperson · X (via rss.app)",
+      "source_tier": 2,
+      "category": "idf-arabic-x",
+      "published_at": "2026-12-20T09:42:00Z",
+      "title": "RT by @AvichayAdraee: This is what @AvichayAdraee, former IDF Arabic spokesperson, shared about our beer in Tel Aviv. The reactions from Lebanon split neatly in two: many praised our initiative, and many demanded our arrest. Unfortunately for the second group, Lebanese authorities have no jurisdiction in Israel, the US, Canada, Australia, or Germany. So I have to ask: should Interpol be notified about \"the beer\"?",
+      "url": "https://x.com/RawaneOsmane/status/2134585284805173591",
+      "summary": "This is what  @AvichayAdraee, former IDF Arabic spokesperson, shared about our beer in Tel Aviv.\nThe reactions from Lebanon split neatly in two: many praised our initiative, and many demanded our arrest.\nUnfortunately for the second group, Lebanese authorities have no jurisdiction in Israel, the US, Canada, Australia, or Germany.\nSo I have to ask: should Interpol be notified about \"the beer\"?افيخاي ادرعي (@AvichayAdraee)\"بدنا نشرب بيرة بتل أبيب\" هذا كان مطلب وحلم بعض اللبنانيين (الأوادم) والحلم تحقق، بحيث شربت البيرة مع نخبة منهم في قلب تل أبيب..\n\nبحيث تشرّفت، بالأمس، بالمشاركة في مأدبة غداء م",
+      "details": {
+        "handle": "@AvichayAdraee",
+        "language": "ar"
+      },
+      "tags": [
+        "x-twitter",
+        "official-body",
+        "claim"
+      ],
+      "title_en": "Former IDF Arabic spokesperson shared about beer in Tel Aviv. Lebanese reactions split between praise and demands for arrest.",
+      "summary_en": "Former IDF Arabic spokesperson shared about beer in Tel Aviv. Lebanese reactions split between praise and demands for arrest. Unfortunately for the second group, Lebanese authorities have no jurisdiction in Israel, the US, Canada, Australia, or Germany.",
+      "has_figures": false
+    },
+    {
+      "id": "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n53oear6652q",
+      "source": "Jerusalem Post",
+      "source_detail": "The Jerusalem Post · Bluesky",
+      "source_tier": 2,
+      "category": "jpost-bsky",
+      "published_at": "2026-12-20T09:08:07.655000Z",
+      "title": "Comment: Gadi Eisenkot, the soft-spoken former IDF chief who lost a son in Gaza, outmanoeuvred Netanyahu to become premier.",
+      "url": "https://www.jpost.com/jerusalem-report/article-918247",
+      "summary": "Comment: Gadi Eisenkot, the soft-spoken former IDF chief who lost a son in Gaza, outmanoeuvred Netanyahu to become premier.\nWritten by @ZvikaKlein.\nwww.jpost.com/jerusalem-re...",
+      "details": {
+        "handle": "thejerusalempost.bsky.social"
+      },
+      "tags": [
+        "bluesky",
+        "israeli-press",
+        "english"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n53o34dun52y",
+      "source": "Jerusalem Post",
+      "source_detail": "The Jerusalem Post · Bluesky",
+      "source_tier": 2,
+      "category": "jpost-bsky",
+      "published_at": "2026-12-20T09:03:00.763000Z",
+      "title": "A drone launched by Yemen's Houthis struck Khazeen Gas Co in Saudi Arabia's Red Sea city of Jeddah, according to the Saudi-led coalition.",
+      "url": "https://www.jpost.com/middle-east/article-918747",
+      "summary": "A drone launched by Yemen's Houthis struck Khazeen Gas Co in Saudi Arabia's Red Sea city of Jeddah, according to the Saudi-led coalition.\nwww.jpost.com/middle-east/...",
+      "details": {
+        "handle": "thejerusalempost.bsky.social"
+      },
+      "tags": [
+        "bluesky",
+        "israeli-press",
+        "english"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "iranintl:https://www.iranintl.com/en/202612205635",
+      "source": "Iran International",
+      "source_detail": "Opposition outlet, London",
+      "source_tier": 3,
+      "category": "iran-news",
+      "published_at": "2026-12-20T08:59:28Z",
+      "title": "Iran approves US-sanctioned oil minister as blockade squeezes exports",
+      "url": "https://www.iranintl.com/en/202612205635",
+      "summary": "Iran’s parliament approved Hamid Bovard as oil minister on Sunday, with 246 lawmakers voting in favor amid mounting pressure on the country's energy sector from war and a US naval blockade.",
+      "details": {},
+      "tags": [
+        "iran-domestic"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n53jftszjz2y",
+      "source": "Jerusalem Post",
+      "source_detail": "The Jerusalem Post · Bluesky",
+      "source_tier": 2,
+      "category": "jpost-bsky",
+      "published_at": "2026-12-20T07:39:32.576000Z",
+      "title": "Israel’s Shin Bet is recruiting Turkish-speaking intelligence analysts as Israeli security officials warn of an increase in Hamas efforts…",
+      "url": "https://www.jpost.com/israel-news/article-918739",
+      "summary": "Israel’s Shin Bet is recruiting Turkish-speaking intelligence analysts as Israeli security officials warn of an increase in Hamas efforts to orchestrate terrorist attacks from Turkey. \nwww.jpost.com/israel-news/...",
+      "details": {
+        "handle": "thejerusalempost.bsky.social"
+      },
+      "tags": [
+        "bluesky",
+        "israeli-press",
+        "english"
+      ],
+      "has_figures": false
+    },
+    {
+      "id": "bluesky:at://did:plc:724gpbnyikkk2zsafpdtwgzu/app.bsky.feed.post/3n53hjtvhlk24",
+      "source": "Jerusalem Post",
+      "source_detail": "The Jerusalem Post · Bluesky",
+      "source_tier": 2,
+      "category": "jpost-bsky",
+      "published_at": "2026-12-20T07:05:59.353000Z",
+      "title": "From addressing hundreds of thousands of Iranian protesters in Munich to awaiting execution in an Iranian prison, Ali Zarei remains defiant…",
+      "url": "https://www.jpost.com/middle-east/iran-news/article-918735",
+      "summary": "From addressing hundreds of thousands of Iranian protesters in Munich to awaiting execution in an Iranian prison, Ali Zarei remains defiant in his support for Reza Pahlavi. \nwww.jpost.com/middle-east/...",
+      "details": {
+        "handle": "thejerusalempost.bsky.social"
+      },
+      "tags": [
+        "bluesky",
+        "israeli-press",
+        "english"
+      ],
+      "has_figures": false
+    }
+  ]
+}
